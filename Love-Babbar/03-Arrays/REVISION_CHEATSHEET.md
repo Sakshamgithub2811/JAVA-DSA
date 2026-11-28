@@ -335,3 +335,38 @@
 * **Complexity:** $\mathcal{O}(m + n)$ Time, $\mathcal{O}(1)$ Space.
 
 ---
+
+### 9️⃣ LeetCode 189: Rotate Array
+* **Pattern:** In-Place Array Reversal (3-Step Reverse Trick)
+* **The "Aha!" Invariant:**
+  ```java
+  k = k % nums.length; // Essential to avoid ArrayIndexOutOfBounds!
+
+  reverse(nums, 0, nums.length - 1); // 1. Reverse entire array
+  reverse(nums, 0, k - 1);           // 2. Reverse first k elements
+  reverse(nums, k, nums.length - 1); // 3. Reverse remaining n - k elements
+
+  // Standard two-pointer reverse helper
+  void reverse(int[] nums, int left, int right) {
+      while (left < right) {
+          int temp = nums[left];
+          nums[left] = nums[right];
+          nums[right] = temp;
+          left++;
+          right--;
+      }
+  }
+  ```
+* **Visual:**
+  ```text
+  nums = [ 1, 2, 3, 4, 5, 6, 7 ], k = 3
+  1. Reverse all:       [ 7, 6, 5, 4, 3, 2, 1 ]
+  2. Reverse first k:   [ 5, 6, 7, 4, 3, 2, 1 ]
+  3. Reverse remaining: [ 5, 6, 7, 1, 2, 3, 4 ] ✅
+  ```
+* **Interview Trap:** 
+  1. Forgetting `k = k % nums.length;` causes `ArrayIndexOutOfBoundsException` when `k >= nums.length`!
+  2. Creating an extra $\mathcal{O}(N)$ array instead of doing it in-place using the 3-step reversal.
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
+
+---

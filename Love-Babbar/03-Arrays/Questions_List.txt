@@ -4,11 +4,11 @@
 
 Total Master Items: 35 Curated Core Questions (FAANG & 450 Sheet Standard)
 Status:
-  [X] Solved & Accepted: 8 Items (LC 167, LC 26, LC 977, LC 27, LC 283, LC 344, LC 125, LC 88)
-  [ ] Remaining: 27 Items
+  [X] Solved & Accepted: 9 Items (LC 167, LC 26, LC 977, LC 27, LC 283, LC 344, LC 125, LC 88, LC 189)
+  [ ] Remaining: 26 Items
 
 ========================================================================================
-                             SECTION 1: COMPLETED QUESTIONS [8/35]
+                             SECTION 1: COMPLETED QUESTIONS [9/35]
 ========================================================================================
 
 [X] 01. LeetCode 167 - Two Sum II - Input Array Is Sorted (Medium)
@@ -59,9 +59,15 @@ Status:
         Trick: p1 = m-1, p2 = n-1, k = m+n-1. Compare from back, fill bigger, while(p2>=0) copy rest
         Link: https://leetcode.com/problems/merge-sorted-array/
 
+[X] 09. LeetCode 189 - Rotate Array (Medium)
+        Pattern: In-Place Array Reversal (3-Step Reverse Trick)
+        Babbar: Homework 03
+        Trick: k = k % n; reverse(0, n-1); reverse(0, k-1); reverse(k, n-1)
+        Link: https://leetcode.com/problems/rotate-array/
+
 
 ========================================================================================
-                             SECTION 2: REMAINING QUESTIONS [27 ITEMS]
+                             SECTION 2: REMAINING QUESTIONS [26 ITEMS]
 ========================================================================================
 
 ----------------------------------------------------------------------------------------

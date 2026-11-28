@@ -370,3 +370,41 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
 
 ---
+
+### 🔟 LeetCode 1752: Check if Array Is Sorted and Rotated
+* **Pattern:** Cyclic Invariant / Count Drops (Giraawat)
+* **The "Aha!" Invariant:**
+  ```java
+  int count = 0;
+  int n = nums.length;
+
+  // 1. Count drops in adjacent elements
+  for (int i = 0; i < n - 1; i++) {
+      if (nums[i] > nums[i + 1]) {
+          count++;
+      }
+  }
+
+  // 2. Circular wrap-around: check last vs first
+  if (nums[n - 1] > nums[0]) {
+      count++;
+  }
+
+  return count <= 1; // Valid if drops <= 1 (0 drops = sorted, 1 drop = rotated)
+  ```
+* **Visual:**
+  ```text
+  Rotated: [ 3, 4, 5,   1, 2 ]
+           3 < 4 (OK)
+           4 < 5 (OK)
+           5 > 1 (DROP #1) 🚨
+           1 < 2 (OK)
+           2 < 3 (Last vs First: OK)
+  Total drops = 1 <= 1 -> true!
+  ```
+* **Interview Trap:** 
+  1. Forgetting to compare the last element `nums[n - 1]` with the first element `nums[0]`. Without this, `[2, 1, 3, 4]` wrongly returns `true`!
+  2. Checking `count == 1` instead of `count <= 1`. An already sorted array like `[1, 2, 3]` or duplicate array `[1, 1, 1]` has `count = 0` or `1`, so `count <= 1` is essential!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
+
+---

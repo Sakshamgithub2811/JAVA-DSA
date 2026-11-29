@@ -408,3 +408,38 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
 
 ---
+
+### 1️⃣1️⃣ LeetCode 11: Container With Most Water
+* **Pattern:** Opposite-Direction Two Pointers (Greedy Area Maximization)
+* **The "Aha!" Invariant:**
+  ```java
+  int left = 0, right = height.length - 1;
+  int maxWater = 0;
+
+  while (left < right) {
+      int width = right - left;
+      int h = Math.min(height[left], height[right]);
+      maxWater = Math.max(maxWater, width * h);
+
+      if (height[left] < height[right]) {
+          left++;  // Move the shorter wall inward to look for a taller one
+      } else {
+          right--;
+      }
+  }
+  return maxWater;
+  ```
+* **Visual:**
+  ```text
+  height = [ 1, 8, 6, 2, 5, 4, 8, 3, 7 ]
+             ↑                       ↑
+            left (0)               right (8)
+  width = 8 - 0 = 8, h = min(1, 7) = 1 ==> area = 8 * 1 = 8
+  height[left] (1) < height[right] (7) -> left++ (discard smaller wall)
+  ```
+* **Interview Trap:** 
+  1. Using brute force $\mathcal{O}(N^2)$ with two nested loops leads to Time Limit Exceeded (TLE) when $N = 10^5$.
+  2. Moving the taller wall instead of the shorter wall. Moving the taller wall guarantees that width decreases while height is STILL bottlenecked by the shorter wall, so area can NEVER increase!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
+
+---

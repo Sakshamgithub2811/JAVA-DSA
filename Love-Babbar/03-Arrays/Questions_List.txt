@@ -4,11 +4,11 @@
 
 Total Master Items: 35 Curated Core Questions (FAANG & 450 Sheet Standard)
 Status:
-  [X] Solved & Accepted: 10 Items (LC 167, LC 26, LC 977, LC 27, LC 283, LC 344, LC 125, LC 88, LC 189, LC 1752)
-  [ ] Remaining: 25 Items
+  [X] Solved & Accepted: 11 Items (LC 167, LC 26, LC 977, LC 27, LC 283, LC 344, LC 125, LC 88, LC 189, LC 1752, LC 11)
+  [ ] Remaining: 24 Items
 
 ========================================================================================
-                             SECTION 1: COMPLETED QUESTIONS [10/35]
+                             SECTION 1: COMPLETED QUESTIONS [11/35]
 ========================================================================================
 
 [X] 01. LeetCode 167 - Two Sum II - Input Array Is Sorted (Medium)
@@ -71,9 +71,15 @@ Status:
         Trick: Count where nums[i] > nums[i+1] + check nums[n-1] > nums[0]. return count <= 1
         Link: https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/
 
+[X] 11. LeetCode 11 - Container With Most Water (Medium)
+        Pattern: Opposite Direction Two-Pointers (Greedy Area Maximization)
+        Pratyush: Episode 08
+        Trick: width = right - left, h = min(h[l], h[r]), maxWater update, move smaller wall pointer
+        Link: https://leetcode.com/problems/container-with-most-water/
+
 
 ========================================================================================
-                             SECTION 2: REMAINING QUESTIONS [25 ITEMS]
+                             SECTION 2: REMAINING QUESTIONS [24 ITEMS]
 ========================================================================================
 
 ----------------------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-﻿# DSA Daily Revision Notifier (Rich Popup & Cheatsheet Launcher)
+# DSA Daily Revision Notifier (Rich Popup & Cheatsheet Launcher)
 # Usage: powershell -ExecutionPolicy Bypass -File "e:\java Dsa\scripts\daily_notifier.ps1"
 
 $schedule = @{

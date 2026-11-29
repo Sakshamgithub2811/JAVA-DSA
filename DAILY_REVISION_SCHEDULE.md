@@ -27,13 +27,13 @@ Kisi bhi question ko bhoolne se bachane ka scientific formula:
 
 Har subah bas yeh 2-3 specific flashcards khol kar dekho:
 
-### 🔹 Day 1 (Kal Subah - Monday Power 4)
-* 📖 **Topic:** Arrays (3Sum, Container, Rotation) + Linked List (Middle)
+### 🔹 Day 1 (Kal Subah - Monday Fresh 4)
+* 📖 **Topic:** Arrays (Fresh 3Sum & Container) + Linked List Unrevised (Remove Nth & Intersection)
 * 🎯 **Revise Flashcards:**
   - `LC 15` (3Sum: Fix $i$, Inward Two Pointers, duplicate skip without HashSet)
   - `LC 11` (Container With Most Water: $w \times \min(h_1, h_2)$, move shorter wall)
-  - `LC 189` (Rotate Array: 3-step reversal `k % n`, reverse(0, n-1), reverse(0, k-1), reverse(k, n-1))
-  - `LC 876` (Middle of LL: Tortoise & Hare `slow = slow.next`, `fast = fast.next.next`)
+  - `LC 19` (Remove Nth Node From End: Dummy node + Fixed gap of N between fast & slow)
+  - `LC 160` (Intersection of Two LL: Dual runner switch `pA = (pA == null) ? headB : pA.next`)
 * ⏱️ **Time:** 12 Minutes (Links: [03-Arrays/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md) & [07-LinkedList/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md))
 
 ### 🔹 Day 2

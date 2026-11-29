@@ -23,8 +23,8 @@ $schedule = @{
         Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
     }
     "Monday" = @{
-        Topic = "ARRAYS & LINKED LIST - Power 4 Revision"
-        Questions = "1. LC 15 (3Sum - Duplicate Bypass Without HashSet)`n2. LC 11 (Container Most Water - Shorter Wall Move)`n3. LC 189 (Rotate Array - 3-Step Reverse Trick)`n4. LC 876 (Middle of LL - Tortoise & Hare)"
+        Topic = "ARRAYS & LINKED LIST - Fresh Unrevised Power 4"
+        Questions = "1. LC 15 (3Sum - Duplicate Bypass Without HashSet)`n2. LC 11 (Container Most Water - Shorter Wall Move)`n3. LC 19 (Remove Nth Node From End - N-Gap Two Pointers)`n4. LC 160 (Intersection of LL - Dual Runner Switch)"
         Cheatsheet = "e:\java Dsa\DAILY_REVISION_SCHEDULE.md"
     }
     "Tuesday" = @{

@@ -443,3 +443,44 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
 
 ---
+
+### 1️⃣2️⃣ LeetCode 15: 3Sum
+* **Pattern:** Two Pointers (Fix One + Inward Two Pointers)
+* **The "Aha!" Invariant:**
+  ```java
+  Arrays.sort(nums);
+  List<List<Integer>> ans = new ArrayList<>();
+
+  for (int i = 0; i < nums.length - 2; i++) {
+      if (i > 0 && nums[i] == nums[i - 1]) continue; // Skip duplicate i
+
+      int left = i + 1, right = nums.length - 1;
+      while (left < right) {
+          int sum = nums[i] + nums[left] + nums[right];
+          if (sum == 0) {
+              ans.add(Arrays.asList(nums[i], nums[left], nums[right]));
+              left++;
+              right--;
+              while (left < right && nums[left] == nums[left - 1]) left++;   // Skip duplicate left
+              while (left < right && nums[right] == nums[right + 1]) right--; // Skip duplicate right
+          } else if (sum < 0) {
+              left++;
+          } else {
+              right--;
+          }
+      }
+  }
+  return ans;
+  ```
+* **Visual:**
+  ```text
+  nums = [ -4, -1, -1, 0, 1, 2 ]  (Sorted)
+            ↑   ↑           ↑
+            i  left       right  ==> fix i, Two Sum for (target = -nums[i])
+  ```
+* **Interview Trap:** 
+  1. Using a `HashSet<List<Integer>>` to filter duplicates takes $\mathcal{O}(N)$ extra space and slows down the solution. In-place skipping with `while` loops is the FAANG gold standard!
+  2. Forgetting to advance pointers `left++` and `right--` before checking `nums[left] == nums[left - 1]`.
+* **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space (excluding returned result).
+
+---

@@ -28,7 +28,7 @@ Yeh file Love Babbar ke saare Array questions ka 100% complete collection hai:
 - [ ] **Problem 12:** Union of Two Arrays
 - [ ] **Problem 13:** Intersection of Two Arrays
 - [x] **Problem 14:** Pair Sum / Two Sum in Sorted Array ([LeetCode 167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/))
-- [ ] **Problem 15:** Triplet Sum (Triplets with target sum)
+- [x] **Problem 15:** Triplet Sum (Triplets with target sum) ([LeetCode 15](https://leetcode.com/problems/3sum/))
 
 ### 🔹 Lecture 30: Array Problem Solving (Part-4)
 - [ ] **Problem 16:** Sort 0s and 1s (Two-pointer approach)

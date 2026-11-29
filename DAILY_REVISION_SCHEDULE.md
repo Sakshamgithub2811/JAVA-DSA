@@ -27,13 +27,14 @@ Kisi bhi question ko bhoolne se bachane ka scientific formula:
 
 Har subah bas yeh 2-3 specific flashcards khol kar dekho:
 
-### 🔹 Day 1 (Kal Subah)
-* 📖 **Topic:** Two Pointers In-Place Basics
+### 🔹 Day 1 (Kal Subah - Monday Power 4)
+* 📖 **Topic:** Arrays (3Sum, Container, Rotation) + Linked List (Middle)
 * 🎯 **Revise Flashcards:**
-  - `LC 167` (Two Sum II - Sorted Array: `sum < target -> left++`, `sum > target -> right--`)
-  - `LC 283` (Move Zeroes: single pass swap with non-zero)
-  - `LC 344` (Reverse String: `left < right`, char swap)
-* ⏱️ **Time:** 10 Minutes (Link: [03-Arrays/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md))
+  - `LC 15` (3Sum: Fix $i$, Inward Two Pointers, duplicate skip without HashSet)
+  - `LC 11` (Container With Most Water: $w \times \min(h_1, h_2)$, move shorter wall)
+  - `LC 189` (Rotate Array: 3-step reversal `k % n`, reverse(0, n-1), reverse(0, k-1), reverse(k, n-1))
+  - `LC 876` (Middle of LL: Tortoise & Hare `slow = slow.next`, `fast = fast.next.next`)
+* ⏱️ **Time:** 12 Minutes (Links: [03-Arrays/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md) & [07-LinkedList/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md))
 
 ### 🔹 Day 2
 * 📖 **Topic:** Reader-Writer Filtering & Digit Maths

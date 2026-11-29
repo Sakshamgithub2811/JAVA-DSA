@@ -23,9 +23,9 @@ $schedule = @{
         Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
     }
     "Monday" = @{
-        Topic = "ARRAYS - Fresh 3Sum & Container Invariants (Sunday Jo Solve Kiye!)"
-        Questions = "1. LC 15 (3Sum - Duplicate Bypass Without HashSet)`n2. LC 11 (Container Most Water - Shorter Wall Move)`n3. LC 1752 (Check Sorted & Rotated - Drop <= 1)"
-        Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
+        Topic = "ARRAYS & LINKED LIST - Power 4 Revision"
+        Questions = "1. LC 15 (3Sum - Duplicate Bypass Without HashSet)`n2. LC 11 (Container Most Water - Shorter Wall Move)`n3. LC 189 (Rotate Array - 3-Step Reverse Trick)`n4. LC 876 (Middle of LL - Tortoise & Hare)"
+        Cheatsheet = "e:\java Dsa\DAILY_REVISION_SCHEDULE.md"
     }
     "Tuesday" = @{
         Topic = "ARRAYS - Water Trapping & Containers"

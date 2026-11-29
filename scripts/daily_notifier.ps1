@@ -1,4 +1,4 @@
-# DSA Daily Revision Notifier (Rich Popup & Cheatsheet Launcher)
+﻿# DSA Daily Revision Notifier (Rich Popup & Cheatsheet Launcher)
 # Usage: powershell -ExecutionPolicy Bypass -File "e:\java Dsa\scripts\daily_notifier.ps1"
 
 $schedule = @{
@@ -23,8 +23,8 @@ $schedule = @{
         Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
     }
     "Monday" = @{
-        Topic = "ARRAYS - Dutch National Flag & 3Sum"
-        Questions = "1. LC 75 (Sort Colors - 0, 1, 2)`n2. LC 15 (3Sum Triplet)"
+        Topic = "ARRAYS - Fresh 3Sum & Container Invariants (Sunday Jo Solve Kiye!)"
+        Questions = "1. LC 15 (3Sum - Duplicate Bypass Without HashSet)`n2. LC 11 (Container Most Water - Shorter Wall Move)`n3. LC 1752 (Check Sorted & Rotated - Drop <= 1)"
         Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
     }
     "Tuesday" = @{

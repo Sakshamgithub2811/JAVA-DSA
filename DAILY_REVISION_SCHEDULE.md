@@ -1,5 +1,7 @@
 # 🧠 Daily DSA Spaced-Repetition Revision Cheatsheet
 > **The Golden Rule:** Har subah code dobara type nahi karna hai! Sirf **10-15 minute** pen-paper par **Pointer Movement aur Dry Run** trace karna hai.
+> 
+> 📝 **Date-Wise Revision History:** [DAILY_REVISION_LOG.md](file:///e:/java%20Dsa/DAILY_REVISION_LOG.md) (Check karo kis tareekh ko kya revise kiya gaya)
 
 ---
 

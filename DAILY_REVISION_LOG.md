@@ -107,3 +107,4 @@
 | **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
 | **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
 | **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
+| **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ⏳ 2026-12-01 | ⏳ Due | ⏳ | Solved |

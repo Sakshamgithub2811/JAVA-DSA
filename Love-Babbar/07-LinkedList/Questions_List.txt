@@ -65,7 +65,7 @@ Status:
         Pattern: Single Pointer Look-Ahead & In-Place Bypass
         Babbar: Lec 86 (Day 9)
         Link: https://leetcode.com/problems/remove-duplicates-from-sorted-list/
-
+ro
 [X] 12. LeetCode 82 - Remove Duplicates from Sorted List II (Medium)
         Pattern: Sentinel/Dummy Node + Fast-Forward Duplicate Skipping (Anchor & Scout)
         Babbar: Lec 87 (Day 10)

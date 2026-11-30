@@ -484,3 +484,46 @@
 * **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space (excluding returned result).
 
 ---
+
+### 1️⃣3️⃣ LeetCode 16: 3Sum Closest
+* **Pattern:** Two Pointers (Fix One + Inward Min Difference Search)
+* **The "Aha!" Invariant:**
+  ```java
+  Arrays.sort(nums);
+  int minDiff = Integer.MAX_VALUE;
+  int closestSum = 0;
+
+  for (int i = 0; i < nums.length - 2; i++) {
+      int left = i + 1, right = nums.length - 1;
+      while (left < right) {
+          int sum = nums[i] + nums[left] + nums[right];
+          int diff = Math.abs(sum - target);
+          
+          if (diff < minDiff) {
+              minDiff = diff;
+              closestSum = sum;
+          }
+          
+          if (sum < target) {
+              left++;
+          } else if (sum > target) {
+              right--;
+          } else {
+              return sum; // Exact match: difference is 0!
+          }
+      }
+  }
+  return closestSum;
+  ```
+* **Visual:**
+  ```text
+  nums = [ -4, -1, 1, 2 ],  target = 1  (Sorted)
+            ↑   ↑     ↑
+            i  left  right  ==> track minDiff = |sum - target|, move pointers inward
+  ```
+* **Interview Trap:** 
+  1. Forgetting to return `sum` immediately when `sum == target` (early exit).
+  2. Storing difference instead of actual `sum` — question asks to return the closest *sum*, not the distance!
+* **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
+
+---

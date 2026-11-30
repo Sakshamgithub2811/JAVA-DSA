@@ -32,7 +32,7 @@ Yeh pattern 2 tarike se chalta hai:
 
 ### 🔹 Episode 7: Two Pointers Pattern: More Interview Questions
 - [x] **Problem 08:** 3Sum (Triplets summing to zero) ([LeetCode 15](https://leetcode.com/problems/3sum/))
-- [ ] **Problem 09:** 3Sum Closest (Triplet sum closest to target) ([LeetCode 16](https://leetcode.com/problems/3sum-closest/))
+- [x] **Problem 09:** 3Sum Closest (Triplet sum closest to target) ([LeetCode 16](https://leetcode.com/problems/3sum-closest/))
 - [ ] **Problem 10:** 4Sum (Quadruplet sum) ([LeetCode 18](https://leetcode.com/problems/4sum/))
 
 ---

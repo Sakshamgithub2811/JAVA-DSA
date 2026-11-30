@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `4 Days` 🔥
-* **Total Unique Questions Revised:** `14 Questions`
+* **Current Active Streak:** `5 Days` 🔥
+* **Total Unique Questions Revised:** `18 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -16,17 +16,17 @@
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
 
-### 🔹 2026-11-30 (Monday) — *[UPCOMING / SCHEDULED]*
+### 🔹 2026-11-30 (Monday) — *[COMPLETED]*
 * **Session Focus:** Arrays Fresh Invariants + Linked List Unrevised Gems
-* **Target Time:** 10 - 12 Minutes
-* **Planned Questions:**
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
 
-| # | Question | Topic / Pattern | Core Invariant Recalled | Status |
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
 | :--- | :--- | :--- | :--- | :---: |
-| 1 | **[LC 15: 3Sum](https://leetcode.com/problems/3sum/)** | Arrays / Two Pointers | Fix $i$, Inward Two Pointers, duplicate bypass without HashSet | ⏳ Planned |
-| 2 | **[LC 11: Container With Most Water](https://leetcode.com/problems/container-with-most-water/)** | Arrays / Two Pointers | Shorter wall is bottleneck $\rightarrow$ `h[l] < h[r] ? l++ : r--` | ⏳ Planned |
-| 3 | **[LC 19: Remove Nth Node From End](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)** | Linked List / Two Pointers | Dummy node + Fast ko $n$ steps aage bhejo (Fixed $n$-gap) | ⏳ Planned |
-| 4 | **[LC 160: Intersection of Two LL](https://leetcode.com/problems/intersection-of-two-linked-lists/)** | Linked List / Runner Switch | `pA = (pA == null) ? headB : pA.next` (dono $L_A + L_B$ distance chalte hain) | ⏳ Planned |
+| 1 | **[LC 15: 3Sum](https://leetcode.com/problems/3sum/)** | Arrays / Two Pointers | Fix $i$, Inward Two Pointers, duplicate bypass without HashSet | ⭐⭐⭐ Solid |
+| 2 | **[LC 11: Container With Most Water](https://leetcode.com/problems/container-with-most-water/)** | Arrays / Two Pointers | Shorter wall is bottleneck $\rightarrow$ `h[l] < h[r] ? l++ : r--` | ⭐⭐⭐ Muscle Memory |
+| 3 | **[LC 19: Remove Nth Node From End](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)** | Linked List / Two Pointers | Fast ko $n$ steps aage bhejo (Fixed $n$-gap) $\rightarrow$ slow lands at predecessor | ⭐⭐⭐ Solid |
+| 4 | **[LC 160: Intersection of Two LL](https://leetcode.com/problems/intersection-of-two-linked-lists/)** | Linked List / Length Diff & Switch | Length diff offset + simultaneous walk $\rightarrow$ meets at node or null | ⭐⭐⭐ Solid |
 
 ---
 
@@ -103,7 +103,7 @@
 | **LC 876** (Middle of LL) | Linked List | 2026-11-20 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
 | **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
 | **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
-| **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ⏳ 2026-11-30 | ⏳ | ⏳ | Scheduled |
-| **LC 15** (3Sum) | Arrays | 2026-11-29 | ⏳ 2026-11-30 | ⏳ | ⏳ | Scheduled |
-| **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ⏳ 2026-11-30 | ⏳ | ⏳ | Scheduled |
-| **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ⏳ 2026-11-30 | ⏳ | ⏳ | Scheduled |
+| **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
+| **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
+| **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
+| **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |

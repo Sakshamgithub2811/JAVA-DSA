@@ -28,9 +28,9 @@ $schedule = @{
         Cheatsheet = "e:\java Dsa\DAILY_REVISION_SCHEDULE.md"
     }
     "Tuesday" = @{
-        Topic = "ARRAYS - Water Trapping & Containers"
-        Questions = "1. LC 11 (Container Most Water)`n2. LC 42 (Trapping Rain Water)"
-        Cheatsheet = "e:\java Dsa\Love-Babbar\03-Arrays\REVISION_CHEATSHEET.md"
+        Topic = "ARRAYS & LL - Fresh Trio + Spaced Review"
+        Questions = "1. LC 16 (3Sum Closest)`n2. LC 18 (4Sum - long overflow + dupe skip)`n3. LC 136 (Single Number - XOR)`n4. LC 189 (Rotate Array) & LC 142 (Cycle II) & LC 234 (Palindrome LL)"
+        Cheatsheet = "e:\java Dsa\DAILY_REVISION_SCHEDULE.md"
     }
     "Wednesday" = @{
         Topic = "MIXED - Rapid Flashcard Blitz"

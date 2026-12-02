@@ -38,13 +38,16 @@ Har subah bas yeh 2-3 specific flashcards khol kar dekho:
   - `LC 160` (Intersection of Two LL: Dual runner switch `pA = (pA == null) ? headB : pA.next`)
 * ⏱️ **Time:** 12 Minutes (Links: [03-Arrays/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md) & [07-LinkedList/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md))
 
-### 🔹 Day 2
-* 📖 **Topic:** Reader-Writer Filtering & Digit Maths
+### 🔹 Day 2 (Tuesday - Today's Revision Set)
+* 📖 **Topic:** Arrays Fresh Trio (3Sum Closest, 4Sum, Single Number) + Day-4 Spaced & LL Gold
 * 🎯 **Revise Flashcards:**
-  - `LC 26` (Remove Duplicates: `officer = 0`, `nums[cm] != nums[officer]`)
-  - `LC 27` (Remove Element: overwrite filter)
-  - `Basic Maths` (`% 10` extract, `/ 10` discard, `* 10 + d` append)
-* ⏱️ **Time:** 10 Minutes
+  - `LC 16` (3Sum Closest: track `minDiff = |sum - target|`, early exit on `sum == target`)
+  - `LC 18` (4Sum: fix `i, j`, `(long)` sum overflow guard, skip dupes on `j > i + 1`)
+  - `LC 136` (Single Number: XOR all elements `ans ^= num`)
+  - `LC 189` (Rotate Array: `k %= n`, 3-step reverse trick)
+  - `LC 142` (Cycle II: reset one pointer to `head` after meeting, walk 1-1 step)
+  - `LC 234` (Palindrome LL: middle $\rightarrow$ reverse 2nd half $\rightarrow$ compare)
+* ⏱️ **Time:** 15 Minutes (Links: [03-Arrays/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md) & [07-LinkedList/REVISION_CHEATSHEET.md](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md))
 
 ### 🔹 Day 3
 * 📖 **Topic:** Backward Fill & Palindrome Logic

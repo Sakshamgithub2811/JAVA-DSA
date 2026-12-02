@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `5 Days` 🔥
-* **Total Unique Questions Revised:** `18 Questions`
+* **Current Active Streak:** `7 Days` 🔥 *(1 Full Week Complete!)*
+* **Total Unique Questions Revised:** `24 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -15,6 +15,37 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-02 (Wednesday) — *[COMPLETED]*
+* **Session Focus:** Day-4 Spaced Check + Linked List Gold Dry Runs (`LC 82` & `LC 92`) + Week-1 Blitz
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 1752: Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/)** | Arrays / Cyclic Invariant | Cyclic drop count (`nums[i] > nums[(i+1) % n]`) $\le 1$ | ⭐⭐⭐ Muscle Memory |
+| 2 | **[LC 206: Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)** | Linked List / 3-Pointers | `forward = curr.next; curr.next = prev; prev = curr; curr = forward;` | ⭐⭐⭐ Muscle Memory |
+| 3 | **[LC 82: Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/)** | Linked List / Dummy + Anchor-Scout | Dummy node + skip entire duplicate cluster (`prev.next = curr.next`); move `prev` only on unique | ⭐⭐⭐ Solid |
+| 4 | **[LC 92: Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/)** | Linked List / Cut-Reverse-Rehook | `leftPre` (`left-1`) + `rightEnd` (`right`), cut `rightEnd.next = null`, reverse `subhead`, re-hook | ⭐⭐⭐ Solid |
+| 5 | **Week-1 Basics Blitz (`LC 167, 283, 344, 125`)** | Arrays / Two Pointers | Convergent pointers & Reader-Writer swap invariants | ⭐⭐⭐ Muscle Memory |
+
+---
+
+### 🔹 2026-12-01 (Tuesday) — *[COMPLETED]*
+* **Session Focus:** Arrays Fresh Combo (3Sum Closest, 4Sum, Single Number) + Day-4 Spaced & LL Gold
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 16: 3Sum Closest](https://leetcode.com/problems/3sum-closest/)** | Arrays / Two Pointers | Sort $\rightarrow$ Fix `i` $\rightarrow$ track `minDiff = |sum - target|`, early return if `sum == target` | ⭐⭐⭐ Solid |
+| 2 | **[LC 18: 4Sum](https://leetcode.com/problems/4sum/)** | Arrays / Two Pointers | Fix `i, j` + inward pointers, `(long)` cast for overflow, skip dupes on `i, j, left, right` | ⭐⭐⭐ Solid |
+| 3 | **[LC 136: Single Number](https://leetcode.com/problems/single-number/)** | Arrays / Bit Manipulation | XOR all elements (`ans ^= num`); $a \oplus a = 0$ cancels pairs | ⭐⭐⭐ Muscle Memory |
+| 4 | **[LC 189: Rotate Array](https://leetcode.com/problems/rotate-array/)** | Arrays / In-Place Reversal | `k %= n` $\rightarrow$ 3-step reverse (`0..n-1`, `0..k-1`, `k..n-1`) | ⭐⭐⭐ Muscle Memory |
+| 5 | **[LC 142: Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)** | Linked List / Floyd's Math | Meet hone par ek pointer `head` par rakho, dono 1-1 step chalao $\rightarrow$ entry node | ⭐⭐⭐ Solid |
+| 6 | **[LC 234: Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/)** | Linked List / Slow-Fast + Reverse | Find middle $\rightarrow$ reverse 2nd half $\rightarrow$ compare both halves | ⭐⭐⭐ Solid |
+
+---
 
 ### 🔹 2026-11-30 (Monday) — *[COMPLETED]*
 * **Session Focus:** Arrays Fresh Invariants + Linked List Unrevised Gems
@@ -89,22 +120,28 @@
 
 | Question | Topic | Solved Date | Revision 1 (Next Day) | Revision 2 (Day 4) | Revision 3 (Day 8) | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **LC 167** (Two Sum II) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ⏳ Due | ⏳ | Locked |
-| **LC 283** (Move Zeroes) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ⏳ Due | ⏳ | Locked |
-| **LC 344** (Reverse String) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ⏳ Due | ⏳ | Locked |
-| **LC 125** (Valid Palindrome) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ⏳ Due | ⏳ | Locked |
+| **LC 167** (Two Sum II) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
+| **LC 283** (Move Zeroes) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
+| **LC 344** (Reverse String) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
+| **LC 125** (Valid Palindrome) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
 | **LC 26** (Remove Duplicates) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ⏳ Due | ⏳ | Locked |
 | **LC 27** (Remove Element) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ⏳ Due | ⏳ | Locked |
 | **LC 977** (Squares Sorted) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ⏳ Due | ⏳ | Locked |
 | **LC 88** (Merge Sorted) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
-| **LC 189** (Rotate Array) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
-| **LC 1752** (Check Sorted & Rotated) | Arrays | 2026-11-28 | ✅ 2026-11-29 | ⏳ Due | ⏳ | Locked |
-| **LC 206** (Reverse LL) | Linked List | 2026-11-20 | ✅ 2026-11-29 | ⏳ Due | ⏳ | Locked |
+| **LC 189** (Rotate Array) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ✅ 2026-12-01 | ⏳ Due | Locked |
+| **LC 1752** (Check Sorted & Rotated) | Arrays | 2026-11-28 | ✅ 2026-11-29 | ✅ 2026-12-02 | ⏳ | Locked |
+| **LC 206** (Reverse LL) | Linked List | 2026-11-20 | ✅ 2026-11-29 | ✅ 2026-12-02 | ⏳ | Locked |
 | **LC 876** (Middle of LL) | Linked List | 2026-11-20 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
 | **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
-| **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
+| **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-01 | ⏳ Due | Locked |
 | **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
 | **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
 | **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
 | **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
-| **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ⏳ 2026-12-01 | ⏳ Due | ⏳ | Solved |
+| **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
+| **LC 18** (4Sum) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
+| **LC 136** (Single Number) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
+| **LC 234** (Palindrome LL) | Linked List | 2026-11-20 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
+| **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
+| **LC 82** (Remove Dupes II) | Linked List | 2026-11-18 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |
+| **LC 92** (Reverse LL II) | Linked List | 2026-11-19 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |

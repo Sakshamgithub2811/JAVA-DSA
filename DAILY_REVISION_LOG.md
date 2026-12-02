@@ -145,3 +145,5 @@
 | **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
 | **LC 82** (Remove Dupes II) | Linked List | 2026-11-18 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |
 | **LC 92** (Reverse LL II) | Linked List | 2026-11-19 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |
+| **LC 42** (Trapping Rain Water) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
+| **LC 259 / GFG** (Triplets Smaller Sum) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |

@@ -84,7 +84,7 @@ Yeh wo top interview questions hain jo major tech companies (MAANG/Product-based
 - [ ] **Sheet 04:** Best Time to Buy and Sell Stock (LeetCode 121)
 - [ ] **Sheet 05:** Next Permutation (LeetCode 31)
 - [ ] **Sheet 06:** Count Inversions in an Array (Merge Sort based - GFG)
-- [ ] **Sheet 07:** Trapping Rain Water (Two-pointer / Prefix Max approach - LeetCode 42)
+- [x] **Sheet 07:** Trapping Rain Water (Two-pointer / Prefix Max approach - LeetCode 42)
 - [ ] **Sheet 08:** Chocolate Distribution Problem (Sliding Window / Greedy - GFG)
 - [ ] **Sheet 09:** Subarray with 0 Sum (Prefix Sum + Hashing - GFG)
 - [ ] **Sheet 10:** Maximum Product Subarray (Kadane's variation - LeetCode 152)

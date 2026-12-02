@@ -39,9 +39,9 @@ Yeh pattern 2 tarike se chalta hai:
 
 ### 🔹 Episode 8: Two Pointers Pattern: Most Important Questions
 - [x] **Problem 11:** Sort Colors / Dutch National Flag Algorithm (Sort 0s, 1s, and 2s) ([LeetCode 75](https://leetcode.com/problems/sort-colors/))
-- [ ] **Problem 12:** Triplets with Smaller Sum (Count triplets with sum < target) (GFG / LeetCode 259)
+- [x] **Problem 12:** Triplets with Smaller Sum (Count triplets with sum < target) (GFG / LeetCode 259)
 - [x] **Problem 13:** Container With Most Water ([LeetCode 11](https://leetcode.com/problems/container-with-most-water/))
-- [ ] **Problem 14:** Trapping Rain Water ([LeetCode 42](https://leetcode.com/problems/trapping-rain-water/))
+- [x] **Problem 14:** Trapping Rain Water ([LeetCode 42](https://leetcode.com/problems/trapping-rain-water/))
 
 ---
 

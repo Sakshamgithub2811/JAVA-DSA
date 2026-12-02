@@ -630,3 +630,77 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
 
 ---
+
+### 1️⃣7️⃣ LeetCode 42: Trapping Rain Water
+* **Pattern:** Prefix-Suffix Boundaries (3-Brick Method) & Two-Pointer Bottleneck ($\mathcal{O}(1)$ Space)
+* **The "Aha!" Invariant:**
+  $$\text{Water}[i] = \min(\text{leftMax}[i], \text{rightMax}[i]) - \text{height}[i]$$
+  * **3-Brick Approach ($\mathcal{O}(N)$ Space — Easy & Clear):**
+    1. `leftMax[i] = Math.max(leftMax[i - 1], height[i])`
+    2. `rightMax[i] = Math.max(rightMax[i + 1], height[i])`
+    3. `water += Math.min(leftMax[i], rightMax[i]) - height[i]`
+  * **Two-Pointer Optimal ($\mathcal{O}(1)$ Space — Interview Gold):**
+    ```java
+    int left = 0, right = height.length - 1;
+    int leftMax = 0, rightMax = 0, water = 0;
+
+    while (left < right) {
+        if (height[left] <= height[right]) {
+            leftMax = Math.max(leftMax, height[left]);
+            water += leftMax - height[left++];
+        } else {
+            rightMax = Math.max(rightMax, height[right]);
+            water += rightMax - height[right--];
+        }
+    }
+    return water;
+    ```
+* **Visual:**
+  ```text
+  height   = [ 3, 0, 2, 0, 4 ]
+  leftMax  = [ 3, 3, 3, 3, 4 ]
+  rightMax = [ 4, 4, 4, 4, 4 ]
+  water    = [ 0, 3, 1, 3, 0 ]  ==> Total = 7
+  ```
+* **Interview Trap:**
+  1. Confusing LC 11 (Container With Most Water: 2 walls only, `width * min`) with LC 42 (Trapping Rain Water: per-bar water above every bar using `leftMax` and `rightMax`).
+  2. In Two Pointers, forgetting that `height[left] <= height[right]` guarantees a tall-enough right wall exists, making `leftMax` the true bottleneck!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space (Prefix/Suffix) or $\mathcal{O}(1)$ Space (Two Pointers).
+
+---
+
+### 1️⃣8️⃣ GFG / LeetCode 259: Triplets with Smaller Sum
+* **Pattern:** Two Pointers (Sorted Count Accumulation — `right - left` Trick)
+* **The "Aha!" Invariant:**
+  ```java
+  Arrays.sort(arr);
+  long count = 0;
+
+  for (int i = 0; i < n - 2; i++) {
+      int left = i + 1, right = n - 1;
+      while (left < right) {
+          long currSum = arr[i] + arr[left] + arr[right];
+          if (currSum < sum) {
+              // Agar right ke saath sum < target hai, toh left+1 .. right sab valid hain!
+              count += (right - left);
+              left++;
+          } else {
+              right--;
+          }
+      }
+  }
+  return count;
+  ```
+* **Visual:**
+  ```text
+  Sorted: [ -2,  0,  1,  3 ], target = 2
+             ↑   ↑       ↑
+             i  left   right  ==> sum = -2 + 0 + 3 = 1 (< 2)
+  Valid pairs with (-2, 0): (0, 3) and (0, 1) -> count += (3 - 1) = 2! Then left++!
+  ```
+* **Interview Trap:**
+  1. Doing `count++` instead of `count += (right - left)` — misses all intermediate pairs between `left` and `right` and gives wrong count!
+  2. Using `int` instead of `long` on GFG (GFG signature expects `long countTriplets(int n, int sum, long arr[])`).
+* **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
+
+---

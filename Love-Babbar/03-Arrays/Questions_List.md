@@ -24,7 +24,7 @@ Yeh file Love Babbar ke saare Array questions ka 100% complete collection hai:
 - [ ] **Problem 10:** Swap Alternate Elements in an Array
 
 ### 🔹 Lecture 29: Array Problem Solving (Part-3)
-- [ ] **Problem 11:** Find Unique Element (XOR logic - element appearing once)
+- [x] **Problem 11:** Find Unique Element (XOR logic - element appearing once) ([LeetCode 136](https://leetcode.com/problems/single-number/))
 - [ ] **Problem 12:** Union of Two Arrays
 - [ ] **Problem 13:** Intersection of Two Arrays
 - [x] **Problem 14:** Pair Sum / Two Sum in Sorted Array ([LeetCode 167](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/))
@@ -32,7 +32,7 @@ Yeh file Love Babbar ke saare Array questions ka 100% complete collection hai:
 
 ### 🔹 Lecture 30: Array Problem Solving (Part-4)
 - [ ] **Problem 16:** Sort 0s and 1s (Two-pointer approach)
-- [ ] **Problem 17:** Sort 0s, 1s and 2s (Dutch National Flag Algorithm / Sort Colors - LeetCode 75)
+- [x] **Problem 17:** Sort 0s, 1s and 2s (Dutch National Flag Algorithm / Sort Colors - LeetCode 75)
 - [ ] **Problem 18:** Move all Negative Numbers to Beginning / Left side
 - [ ] **Problem 19:** Find Pivot Index / Equilibrium Index (LeetCode 724)
 

@@ -527,3 +527,106 @@
 * **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
 
 ---
+
+### 1️⃣4️⃣ LeetCode 18: 4Sum
+* **Pattern:** Two Pointers (Fix Two Indices $i$ & $j$ + Inward Two Pointers)
+* **The "Aha!" Invariant:**
+  ```java
+  Arrays.sort(nums);
+  List<List<Integer>> ans = new ArrayList<>();
+  int n = nums.length;
+
+  for (int i = 0; i < n - 3; i++) {
+      if (i > 0 && nums[i] == nums[i - 1]) continue; // Skip duplicate i
+
+      for (int j = i + 1; j < n - 2; j++) {
+          if (j > i + 1 && nums[j] == nums[j - 1]) continue; // Skip duplicate j
+
+          int left = j + 1, right = n - 1;
+          while (left < right) {
+              long sum = (long) nums[i] + nums[j] + nums[left] + nums[right]; // Long cast prevents overflow!
+
+              if (sum == target) {
+                  ans.add(Arrays.asList(nums[i], nums[j], nums[left], nums[right]));
+                  left++;
+                  right--;
+                  while (left < right && nums[left] == nums[left - 1]) left++;   // Skip duplicate left
+                  while (left < right && nums[right] == nums[right + 1]) right--; // Skip duplicate right
+              } else if (sum < target) {
+                  left++;
+              } else {
+                  right--;
+              }
+          }
+      }
+  }
+  return ans;
+  ```
+* **Visual:**
+  ```text
+  nums = [ 1, 0, -1, 0, -2, 2 ], target = 0
+  Sorted: [ -2,  -1,   0,   0,   1,   2 ]
+             ↑    ↑    ↑              ↑
+             i    j   left          right  ==> sum = -2 + (-1) + 0 + 2 = -1 (< 0) -> left++
+  ```
+* **Interview Trap:** 
+  1. **32-Bit Integer Overflow:** $(10^9 + 10^9 + 10^9 + 10^9)$ will wrap around in `int`. Explicit `(long)` cast on first operand is mandatory!
+  2. **Duplicate Handling on `j`:** Checking `j > 0` instead of `j > i + 1`. The first occurrence after `i` must always be considered!
+  3. **Using HashSet:** Using `HashSet<List<Integer>>` wastes space and gives poor interview impression; in-place skipping is $\mathcal{O}(1)$ auxiliary space.
+* **Complexity:** $\mathcal{O}(N^3)$ Time, $\mathcal{O}(1)$ Auxiliary Space (excluding returned list).
+
+---
+
+### 1️⃣5️⃣ LeetCode 136: Single Number
+* **Pattern:** Bit Manipulation (XOR Self-Cancellation Invariant)
+* **The "Aha!" Invariant:**
+  ```java
+  int ans = 0;
+  for (int num : nums) {
+      ans ^= num; // a ^ a = 0 and a ^ 0 = a
+  }
+  return ans;
+  ```
+* **Visual:**
+  ```text
+  nums = [ 4, 1, 2, 1, 2 ]
+  ans  = 0 ^ 4 ^ 1 ^ 2 ^ 1 ^ 2
+       = 4 ^ (1 ^ 1) ^ (2 ^ 2)
+       = 4 ^ 0 ^ 0
+       = 4
+  ```
+* **Interview Trap:** 
+  1. Typo `ans = ans ^ ans` instead of `ans = ans ^ num` (which always gives 0!).
+  2. Trying to use HashMap or HashSet which takes $\mathcal{O}(N)$ extra space, violating the $\mathcal{O}(1)$ space requirement.
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
+
+---
+
+### 1️⃣6️⃣ LeetCode 75: Sort Colors
+* **Pattern:** Counting (2-Pass) & Dutch National Flag Algorithm (1-Pass, 3 Pointers)
+* **The "Aha!" Invariant:**
+  * **Method 1 (Counting — 2 Passes):** Count `zeros`, `ones`, `twos` and overwrite array in order.
+  * **Method 2 (DNF — 1 Pass Interview Gold):**
+    ```java
+    int low = 0, mid = 0, high = nums.length - 1;
+    while (mid <= high) {
+        if (nums[mid] == 0) {
+            swap(nums, low++, mid++); // 0 goes to left zone
+        } else if (nums[mid] == 1) {
+            mid++;                    // 1 stays in middle
+        } else {
+            swap(nums, mid, high--);  // 2 goes to right zone (DO NOT mid++!)
+        }
+    }
+    ```
+* **Visual (DNF Zones):**
+  ```text
+  [ 0, 0, ... | 1, 1, ... |  ?  ?  ?  | 2, 2, ... ]
+    0..low-1    low..mid-1  mid..high   high+1..n-1
+  ```
+* **Interview Trap:**
+  1. Doing `mid++` when `nums[mid] == 2`! The element swapped from `high` is unscanned, so `mid` must stay to inspect it.
+  2. Forgetting `low++` and `mid++` after swapping `0` (causes infinite loop).
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
+
+---

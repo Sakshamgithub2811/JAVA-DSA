@@ -33,12 +33,12 @@ Yeh pattern 2 tarike se chalta hai:
 ### 🔹 Episode 7: Two Pointers Pattern: More Interview Questions
 - [x] **Problem 08:** 3Sum (Triplets summing to zero) ([LeetCode 15](https://leetcode.com/problems/3sum/))
 - [x] **Problem 09:** 3Sum Closest (Triplet sum closest to target) ([LeetCode 16](https://leetcode.com/problems/3sum-closest/))
-- [ ] **Problem 10:** 4Sum (Quadruplet sum) ([LeetCode 18](https://leetcode.com/problems/4sum/))
+- [x] **Problem 10:** 4Sum (Quadruplet sum) ([LeetCode 18](https://leetcode.com/problems/4sum/))
 
 ---
 
 ### 🔹 Episode 8: Two Pointers Pattern: Most Important Questions
-- [ ] **Problem 11:** Sort Colors / Dutch National Flag Algorithm (Sort 0s, 1s, and 2s) ([LeetCode 75](https://leetcode.com/problems/sort-colors/))
+- [x] **Problem 11:** Sort Colors / Dutch National Flag Algorithm (Sort 0s, 1s, and 2s) ([LeetCode 75](https://leetcode.com/problems/sort-colors/))
 - [ ] **Problem 12:** Triplets with Smaller Sum (Count triplets with sum < target) (GFG / LeetCode 259)
 - [x] **Problem 13:** Container With Most Water ([LeetCode 11](https://leetcode.com/problems/container-with-most-water/))
 - [ ] **Problem 14:** Trapping Rain Water ([LeetCode 42](https://leetcode.com/problems/trapping-rain-water/))

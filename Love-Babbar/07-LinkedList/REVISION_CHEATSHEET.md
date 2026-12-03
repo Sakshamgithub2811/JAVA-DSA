@@ -11,11 +11,11 @@
 * 🟡 **Bucket 2 (Edge Case Care - 15 Din me 1 baar):**
   * `LC 2095` (Delete Middle), `LC 203` (Remove Elements with Val), `LC 83` (Duplicates I), `LC 19` (Remove Nth)
 * 🔴 **Bucket 3 (Interview Gold - Har hafte 1 baar pen-paper trace):**
-  * `LC 142` (Cycle Entry Math Proof), `LC 234` (Palindrome Combo), `LC 82` (Duplicates II - Anchor & Scout), `LC 92` (Sublist Cut & Reverse)
+  * `LC 142` (Cycle Entry Math Proof), `LC 234` (Palindrome Combo), `LC 82` (Duplicates II - Anchor & Scout), `LC 92` (Sublist Cut & Reverse), `LC 143` (Reorder List - Triple Combo)
 
 ---
 
-## 📑 19 LeetCode Master Questions (1-Minute Flashcards)
+## 📑 20 LeetCode Master Questions (1-Minute Flashcards)
 
 ---s
 
@@ -451,6 +451,38 @@
   largeDummy -> [ 4 ] -> [ 3 ] -> [ 5 ] (largeTail -> null)
   ```
 * **Interview Trap:** Agar `largeTail.next = null;` lagana bhool gaye, toh original list ka koi purana connection bach jayega jo small list ke node ko point kar raha hoga $\rightarrow$ **Cycle (Infinite Loop) create ho jayegi!**
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
+
+---
+
+### 2️⃣0️⃣ LeetCode 143: Reorder List
+* **Pattern:** The Triple Combo (`LC 876` Middle + `LC 206` Reverse + Zigzag Merge)
+* **The "Aha!" Invariant:**
+  ```java
+  // 1. Middle nikalo (LC 876)
+  ListNode mid = findMiddle(head);
+
+  // 2. Cut karo & 2nd half reverse karo (LC 206)
+  ListNode second = reverseList(mid.next);
+  mid.next = null; // ⚠️ CRITICAL: Cycle trap se bachne ke liye cut zaroori!
+
+  // 3. Zigzag Merge (while second != null)
+  ListNode first = head;
+  while (second != null) {
+      ListNode next1 = first.next, next2 = second.next;
+      first.next = second;
+      second.next = next1;
+      first = next1;
+      second = next2;
+  }
+  ```
+* **Visual:**
+  ```text
+  first:   [1] -> [2] -> [3] -> null
+  second:  [5] -> [4] -> null
+  Merge:   [1] -> [5] -> [2] -> [4] -> [3] -> null
+  ```
+* **Interview Trap:** `mid.next = null;` bhool gaye toh `mid` aur `second`'s tail aapas me cycle (`3 <-> 4`) bana lenge $\rightarrow$ **Infinite Loop / Cycle Error!**
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
 
 ---

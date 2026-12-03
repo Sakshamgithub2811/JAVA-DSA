@@ -4,12 +4,12 @@
 
 Total Items: 30 Items (27 LeetCode Problems + 3 Scratch Implementations)
 Status:
-  [X] Solved & Accepted: 22 Items (19 LeetCode + 3 Scratch Implementations)
+  [X] Solved & Accepted: 23 Items (20 LeetCode + 3 Scratch Implementations)
   [~] Theory/Pattern Watched: 2 Problems (LC 202 & LC 287)
-  [ ] Remaining: 8 LeetCode Problems (All Scratch Implementations 100% Complete!)
+  [ ] Remaining: 7 LeetCode Problems (All Scratch Implementations 100% Complete!)
 
 ========================================================================================
-                             SECTION 1: COMPLETED QUESTIONS [22/30]
+                             SECTION 1: COMPLETED QUESTIONS [23/30]
 ========================================================================================
 
 [X] 01. Singly Linked List Implementation from Scratch (17 Functions Complete)
@@ -121,6 +121,12 @@ ro
         Functions: insertAtHead, insertAtTail, insertAtPosition, display, search, deleteHead, deleteTail, deleteAtPosition
         Babbar: Lec 80 (Day 3)
 
+[X] 23. LeetCode 143 - Reorder List (Medium)
+        Pattern: The Triple Combo (Middle LC 876 + Reverse LC 206 + Zigzag Merge)
+        Pratyush: Episode 20
+        Trick: findMiddle -> reverse(mid.next) -> mid.next = null (cycle trap!) -> mergeZigzag
+        Link: https://leetcode.com/problems/reorder-list/
+
 --- CONCEPT / THEORY COVERED FROM PRATYUSH ---
 [~] 23. LeetCode 202 - Happy Number (Easy)
         Pattern: Fast & Slow Pointer on Number Digit Squares (Cycle Detection)
@@ -134,17 +140,12 @@ ro
 
 
 ========================================================================================
-                             SECTION 2: REMAINING QUESTIONS [8 ITEMS]
+                             SECTION 2: REMAINING QUESTIONS [7 ITEMS]
 ========================================================================================
 
 ----------------------------------------------------------------------------------------
-PART A: IN-PLACE REVERSALS & ROTATIONS (2 Items)
+PART A: IN-PLACE REVERSALS & ROTATIONS (1 Item)
 ----------------------------------------------------------------------------------------
-[ ] 25. LeetCode 143 - Reorder List (Medium)
-        Pratyush: Episode 20
-        Trick: Middle -> Reverse 2nd half -> Zigzag merge
-        Link: https://leetcode.com/problems/reorder-list/
-
 [ ] 26. LeetCode 25 - Reverse Nodes in k-Group (Hard)
         Babbar: Lec 100 (Day 23) | Pratyush Master Video
         Trick: Check if k nodes exist, reverse k nodes, recursive call for rest

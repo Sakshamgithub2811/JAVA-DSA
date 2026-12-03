@@ -34,7 +34,7 @@ Pratyush pure Linked List topic ko do sabse powerful patterns me divide karke pa
 ### 🔹 Episode 20: Slow & Fast Pointer Pattern (Part 2 - Advanced)
 - [x] **Problem 04:** Find Starting Node of Cycle in Linked List ([LeetCode 142](https://leetcode.com/problems/linked-list-cycle-ii/))
 - [x] **Problem 05:** Palindrome Linked List (Find Middle -> Reverse 2nd half -> Compare) ([LeetCode 234](https://leetcode.com/problems/palindrome-linked-list/))
-- [ ] **Problem 06:** Reorder List (Fold list around middle) ([LeetCode 143](https://leetcode.com/problems/reorder-list/))
+- [x] **Problem 06:** Reorder List (Fold list around middle) ([LeetCode 143](https://leetcode.com/problems/reorder-list/))
 
 ---
 

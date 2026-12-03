@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `7 Days` 🔥 *(1 Full Week Complete!)*
-* **Total Unique Questions Revised:** `24 Questions`
+* **Current Active Streak:** `8 Days` 🔥
+* **Total Unique Questions Revised:** `27 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -15,6 +15,22 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-03 (Thursday) — *[COMPLETED]*
+* **Session Focus:** Two Pointers Finale Next-Day Lock (`LC 75, 42, 259`) + Day-4 Spaced Check (`LC 15, 19, 160`)
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 75: Sort Colors](https://leetcode.com/problems/sort-colors/)** | Arrays / Counting & DNF | `low, mid, high` 3-way partition; swap `2` with `high--` without `mid++` | ⭐⭐⭐ Solid |
+| 2 | **[LC 42: Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)** | Arrays / Prefix & Two Pointers | $\min(\text{leftMax}, \text{rightMax}) - \text{height}[i]$; move smaller boundary `h[l] <= h[r]` | ⭐⭐⭐ Solid |
+| 3 | **Triplets with Smaller Sum (GFG / LC 259)** | Arrays / Two Pointers | Sort $\rightarrow$ when `currSum < sum`, `count += (right - left); left++;` | ⭐⭐⭐ Solid |
+| 4 | **[LC 15: 3Sum](https://leetcode.com/problems/3sum/)** | Arrays / Two Pointers | `nums[i] > 0` early break + `target = -nums[i]` + duplicate skip (`right--`) | ⭐⭐⭐ Muscle Memory |
+| 5 | **[LC 19: Remove Nth Node From End](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)** | Linked List / Two Pointers | Dummy node + fixed $N$-gap between `fast` and `slow` | ⭐⭐⭐ Muscle Memory |
+| 6 | **[LC 160: Intersection of Two LL](https://leetcode.com/problems/intersection-of-two-linked-lists/)** | Linked List / Runner Switch | `pA = (pA == null) ? headB : pA.next` cancels length diff | ⭐⭐⭐ Muscle Memory |
+
+---
 
 ### 🔹 2026-12-02 (Wednesday) — *[COMPLETED]*
 * **Session Focus:** Day-4 Spaced Check + Linked List Gold Dry Runs (`LC 82` & `LC 92`) + Week-1 Blitz
@@ -135,15 +151,16 @@
 | **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ⏳ Due | ⏳ | Locked |
 | **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-01 | ⏳ Due | Locked |
 | **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
-| **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
-| **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
-| **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ⏳ Due | ⏳ | Locked |
+| **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-03 | ⏳ Due | Locked |
+| **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ✅ 2026-12-03 | ⏳ Due | Locked |
+| **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ✅ 2026-12-03 | ⏳ Due | Locked |
 | **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
 | **LC 18** (4Sum) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
 | **LC 136** (Single Number) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
 | **LC 234** (Palindrome LL) | Linked List | 2026-11-20 | ✅ 2026-12-01 | ⏳ Due | ⏳ | Locked |
-| **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
+| **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ⏳ Due | ⏳ | Locked |
 | **LC 82** (Remove Dupes II) | Linked List | 2026-11-18 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |
 | **LC 92** (Reverse LL II) | Linked List | 2026-11-19 | ✅ 2026-12-02 | ⏳ Due | ⏳ | Locked |
-| **LC 42** (Trapping Rain Water) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
-| **LC 259 / GFG** (Triplets Smaller Sum) | Arrays | 2026-12-02 | ⏳ 2026-12-03 | ⏳ Due | ⏳ | Solved |
+| **LC 42** (Trapping Rain Water) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ⏳ Due | ⏳ | Locked |
+| **LC 259 / GFG** (Triplets Smaller Sum) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ⏳ Due | ⏳ | Locked |
+| **LC 143** (Reorder List) | Linked List | 2026-12-03 | ⏳ 2026-12-04 | ⏳ Due | ⏳ | Solved |

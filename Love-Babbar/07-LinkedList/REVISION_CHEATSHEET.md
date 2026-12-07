@@ -9,7 +9,7 @@
 * 🟢 **Bucket 1 (Muscle Memory - Mahine me 1 baar):**
   * `LC 206` (Reverse), `LC 876` (Middle), `LC 141` (Cycle I), `LC 237` (Delete Node without Head), `LC 24` (Swap Pairs), `LC 61` (Rotate List), `LC 1721` (Swap Nodes), `LC 21` (Merge Lists), `LC 86` (Partition List)
 * 🟡 **Bucket 2 (Edge Case Care - 15 Din me 1 baar):**
-  * `LC 2095` (Delete Middle), `LC 203` (Remove Elements with Val), `LC 83` (Duplicates I), `LC 19` (Remove Nth)
+  * `LC 2095` (Delete Middle), `LC 203` (Remove Elements with Val), `LC 83` (Duplicates I), `LC 19` (Remove Nth), `LC 725` (Split List in Parts), `LC 2816` (Double a Number in LL)
 * 🔴 **Bucket 3 (Interview Gold - Har hafte 1 baar pen-paper trace):**
   * `LC 142` (Cycle Entry Math Proof), `LC 234` (Palindrome Combo), `LC 82` (Duplicates II - Anchor & Scout), `LC 92` (Sublist Cut & Reverse), `LC 143` (Reorder List - Triple Combo)
 
@@ -483,6 +483,77 @@
   Merge:   [1] -> [5] -> [2] -> [4] -> [3] -> null
   ```
 * **Interview Trap:** `mid.next = null;` bhool gaye toh `mid` aur `second`'s tail aapas me cycle (`3 <-> 4`) bana lenge $\rightarrow$ **Infinite Loop / Cycle Error!**
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
+
+---
+
+### 2️⃣1️⃣ LeetCode 725: Split Linked List in Parts
+* **Pattern:** Quotient & Remainder Division (`base = n / k`, `extra = n % k`)
+* **The "Aha!" Invariant:**
+  ```java
+  // 1. Length n nikalo (while curr != null)
+  int baseSize = n / k, extra = n % k;
+  ListNode[] ans = new ListNode[k];
+
+  // 2. curr ko head par reset karke k parts me split karo
+  curr = head;
+  for (int i = 0; i < k; i++) {
+      if (curr == null) break;
+      ans[i] = curr;
+      int partSize = baseSize + (extra > 0 ? 1 : 0);
+      if (extra > 0) extra--;
+
+      // 1st node par already khade hain -> (partSize - 1) steps chalo
+      for (int j = 1; j < partSize; j++) {
+          curr = curr.next;
+      }
+
+      ListNode nextPart = curr.next;
+      curr.next = null; // ⚠️ Part ko kaat ke alag karo
+      curr = nextPart;
+  }
+  ```
+* **Visual (`[1,2,3,4,5], k = 3`):**
+  ```text
+  n = 5, base = 1, extra = 2
+  ans[0]: [1]->[2]->null   |   ans[1]: [3]->[4]->null   |   ans[2]: [5]->null
+  ```
+* **Interview Trap:**
+  1. Length loop me `while (curr != null)` likhna (`curr != head` likhne par `n = 0` reh jaayega!).
+  2. Length count ke baad `curr = head;` reset karna mat bhoolna.
+  3. `for (int j = 1; j < partSize; j++)` matlab `partSize - 1` jumps (kyunki 1st node already saved hai).
+* **Complexity:** $\mathcal{O}(N + k)$ Time, $\mathcal{O}(1)$ Extra Space.
+
+---
+
+### 2️⃣2️⃣ LeetCode 2816: Double a Number Represented as a Linked List
+* **Pattern:** Linked List Math + Carry (`LC 206` Reverse $\rightarrow$ Multiply + Carry $\rightarrow$ Reverse Back)
+* **The "Aha!" Invariant:**
+  ```java
+  head = reverseList(head); // Unit digit front par laao
+  int carry = 0;
+  ListNode curr = head, prev = null;
+
+  while (curr != null) {
+      int sum = curr.val * 2 + carry;
+      curr.val = sum % 10;
+      carry = sum / 10;
+      prev = curr;
+      curr = curr.next;
+  }
+
+  // ⚠️ CRITICAL TRAP: End me leftover carry ke liye nayi node!
+  if (carry > 0) prev.next = new ListNode(carry);
+
+  return reverseList(head);
+  ```
+* **Visual (`9 -> 9 -> 9`):**
+  ```text
+  Reverse:  9 -> 9 -> 9
+  x2+Carry: 8 -> 9 -> 9 (carry = 1) -> attach new node(1) to prev -> 8 -> 9 -> 9 -> 1
+  Reverse:  1 -> 9 -> 9 -> 8
+  ```
+* **Interview Trap:** Loop khatam hone par `curr == null` hota hai, isliye **`prev`** pointer maintain karna zaroori hai taaki `if (carry > 0)` par `prev.next = new ListNode(carry)` attach kar sakein!
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Space.
 
 ---

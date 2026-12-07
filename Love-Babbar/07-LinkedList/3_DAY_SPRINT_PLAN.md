@@ -36,8 +36,8 @@
 
 | # | Item / Question | Type | Difficulty | Core Strategy / Concept |
 |---|---|---|---|---|
-| 10 | **[LC 725: Split List in Parts](https://leetcode.com/problems/split-linked-list-in-parts/)** | LeetCode | Medium | **Quotient & Remainder Division:** List ko $k$ equal hisso me kaatna. |
-| 11 | **[LC 2816: Double a Number in LL](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/)** | LeetCode | Medium | **Reverse + Multiply by 2 with Carry** (ya single-pass look-ahead). |
+| 10 | ~~**[LC 725: Split List in Parts](https://leetcode.com/problems/split-linked-list-in-parts/)**~~ | LeetCode | Medium | ✅ **COMPLETED!** (`n / k` base + `n % k` extra, walk `partSize - 1`, cut `curr.next = null`) |
+| 11 | ~~**[LC 2816: Double a Number in LL](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/)**~~ | LeetCode | Medium | ✅ **COMPLETED!** (`reverse` + `sum = val * 2 + carry` + `if (carry > 0) prev.next = new ListNode(carry)` + `reverse`) |
 | 12 | **[LC 2: Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)** | LeetCode | Medium | **Column-wise Addition with Carry:** Standard FAANG question. |
 | 13 | **[LC 138: Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/)** | LeetCode | Medium | **Interweaving Nodes ($O(1)$ space):** $A \rightarrow A' \rightarrow B \rightarrow B'$. |
 | 14 | **[LC 148: Sort List (Merge Sort on LL)](https://leetcode.com/problems/sort-list/)** | LeetCode | Medium / Hard | **Merge Sort Recursive:** Middle split + Merge Two Lists (LC 21). |

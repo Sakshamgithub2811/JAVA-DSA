@@ -233,3 +233,5 @@
 | **LC 143** (Reorder List) | Linked List | 2026-12-03 | ✅ 2026-12-04 | ✅ 2026-12-07 | ⏳ Due | Locked |
 | **LC 725** (Split List in Parts) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
+| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
+| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |

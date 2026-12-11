@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `13 Days` 🔥
-* **Total Unique Questions Revised:** `30 Questions`
+* **Current Active Streak:** `1 Day (Resumed 🔥 | 14 Total Sessions)`
+* **Total Unique Questions Revised:** `34 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -17,6 +17,20 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-11 (Friday) — *[COMPLETED]*
+* **Session Focus:** Stack & Floyd Recent Batch 1 Lock (`LC 1047, 20, 921, 287`)
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 1047: Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)** | Stacks / Adjacent Cancellation | `!st.isEmpty() && st.peek() == ch` $\rightarrow$ `pop()`, else `push()`; `return sb.reverse().toString();` | ⭐⭐⭐ Solid |
+| 2 | **[LC 20: Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)** | Stacks / LIFO Matching | Open push; close par `isEmpty()` + mismatch guard, end me `return st.isEmpty();` | ⭐⭐⭐ Solid |
+| 3 | **[LC 921: Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)** | Stacks / Balance | Unmatched `')'` (`count++`) + unmatched `'('` (`st.size()` / `open`); `return count + st.size();` | ⭐⭐⭐ Solid |
+| 4 | **[LC 287: Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)** | Arrays / Floyd's Cycle | `slow = nums[slow]`, `fast = nums[nums[fast]]`; meet par `slow = 0` reset $\rightarrow$ 1-1 step | ⭐⭐⭐ Solid |
+
+---
 
 ### 🔹 2026-12-08 (Tuesday) — *[COMPLETED]*
 * **Session Focus:** 6 Day-8 Permanent Unlocks (`LC 16, 18, 136, 234, 876, 141`) *(Note: Syntax Cheatsheet scan deferred to tomorrow)*
@@ -251,7 +265,7 @@
 | **LC 143** (Reorder List) | Linked List | 2026-12-03 | ✅ 2026-12-04 | ✅ 2026-12-07 | ⏳ Due | Locked |
 | **LC 725** (Split List in Parts) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
-| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
-| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
-| **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
-| **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ⏳ Due | ⏳ | ⏳ | Solved |
+| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |

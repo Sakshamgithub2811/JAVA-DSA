@@ -37,7 +37,7 @@ Yeh file Love Babbar ke saare Array questions ka 100% complete collection hai:
 - [ ] **Problem 19:** Find Pivot Index / Equilibrium Index (LeetCode 724)
 
 ### 🔹 Lecture 31: Missing Elements from an Array of Duplicates
-- [ ] **Problem 20:** Find Duplicate Number in array of $N+1$ integers (LeetCode 287)
+- [x] **Problem 20:** Find Duplicate Number in array of $N+1$ integers (LeetCode 287) ✅
 - [ ] **Problem 21:** Find Missing Elements from an Array with Duplicates (Index marking / Visited method)
 
 ### 🔹 Lecture 32: Maximum Sum Contiguous SubArray (Kadane's Algorithm)

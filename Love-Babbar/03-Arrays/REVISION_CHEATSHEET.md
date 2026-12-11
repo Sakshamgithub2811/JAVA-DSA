@@ -704,3 +704,33 @@
 * **Complexity:** $\mathcal{O}(N^2)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
 
 ---
+
+### 1️⃣9️⃣ LeetCode 287: Find the Duplicate Number
+* **Pattern:** Floyd's Cycle Detection (`LC 142` Disguised on Array Indices!)
+* **The "Aha!" Invariant:**
+  ```java
+  int slow = 0, fast = 0;
+  while (true) {
+      slow = nums[slow];
+      fast = nums[nums[fast]]; // 2 jumps = fast.next.next
+      if (slow == fast) {
+          slow = 0;
+          while (slow != fast) {
+              slow = nums[slow];
+              fast = nums[fast];
+          }
+          return slow;
+      }
+  }
+  ```
+* **Visual (`[1, 3, 4, 2, 2]`):**
+  ```text
+  0 -> 1 -> 3 -> 2 -> 4
+                 ^____|   (Cycle entry = 2 = Duplicate!)
+  ```
+* **Interview Trap:**
+  1. Putting `return -1;` inside `while (true)` (exits on step 1) OR after `while (true)` (Java compile error: `unreachable statement`).
+  2. Modifying the array (sorting/negative marking) or using a `HashSet` violates the $\mathcal{O}(1)$ space + read-only array constraint!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(1)$ Auxiliary Space.
+
+---

@@ -4,12 +4,12 @@
 
 Total Items: 30 Items (27 LeetCode Problems + 3 Scratch Implementations)
 Status:
-  [X] Solved & Accepted: 25 Items (22 LeetCode + 3 Scratch Implementations)
-  [~] Theory/Pattern Watched: 2 Problems (LC 202 & LC 287)
+  [X] Solved & Accepted: 26 Items (23 LeetCode + 3 Scratch Implementations)
+  [~] Theory/Pattern Watched: 1 Problem (LC 202)
   [ ] Remaining: 4 LeetCode Problems (All Scratch Implementations 100% Complete!)
 
 ========================================================================================
-                             SECTION 1: COMPLETED QUESTIONS [25/30]
+                             SECTION 1: COMPLETED QUESTIONS [26/30]
 ========================================================================================
 
 [X] 01. Singly Linked List Implementation from Scratch (17 Functions Complete)
@@ -139,16 +139,17 @@ ro
         Trick: Keep prev pointer to attach leftover carry node (if carry > 0) after loop
         Link: https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/
 
+[X] 26. LeetCode 287 - Find the Duplicate Number (Medium)
+        Pattern: Floyd's Cycle Detection on Array Values as Pointers (Slow & Fast)
+        Babbar: Lec 31 (Day 5 Arrays) | Pratyush: Episode 21
+        Trick: slow = nums[slow], fast = nums[nums[fast]]; reset slow = 0 on meet -> 1-1 step
+        Link: https://leetcode.com/problems/find-the-duplicate-number/
+
 --- CONCEPT / THEORY COVERED FROM PRATYUSH ---
 [~] 23. LeetCode 202 - Happy Number (Easy)
         Pattern: Fast & Slow Pointer on Number Digit Squares (Cycle Detection)
         Pratyush: Episode 18
         Link: https://leetcode.com/problems/happy-number/
-
-[~] 24. LeetCode 287 - Find the Duplicate Number in Array (Medium)
-        Pattern: Floyd's Cycle Detection on Array Values as Pointers
-        Pratyush: Episode 21
-        Link: https://leetcode.com/problems/find-the-duplicate-number/
 
 
 ========================================================================================

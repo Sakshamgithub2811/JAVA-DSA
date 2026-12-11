@@ -59,3 +59,34 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space.
 
 ---
+
+### 3️⃣ LeetCode 921: Minimum Add to Make Parentheses Valid
+* **Pattern:** Parenthesis Balance (`Stack` $\rightarrow$ $\mathcal{O}(1)$ Counter Optimization)
+* **The "Aha!" Invariant:**
+  ```java
+  // Approach 1: Stack (O(N) Space)
+  int count = 0;
+  Stack<Character> st = new Stack<>();
+  for (int i = 0; i < s.length(); i++) {
+      char ch = s.charAt(i);
+      if (ch == '(') st.push(ch);
+      else if (st.isEmpty()) count++; // unmatched ')'
+      else st.pop();
+  }
+  return count + st.size(); // unmatched ')' + unmatched '('
+
+  // Approach 2: Interview Follow-Up (O(1) Space — sirf '(' counter!)
+  int open = 0, closeNeeded = 0;
+  for (int i = 0; i < s.length(); i++) {
+      if (s.charAt(i) == '(') open++;
+      else if (open == 0) closeNeeded++;
+      else open--;
+  }
+  return closeNeeded + open;
+  ```
+* **Interview Trap:**
+  1. `st.isEmpty()` par `return count;` mat karna (`")("` case me loop aadha chhoot jaayega!) — wahin `count++` karke aage badho.
+  2. Loop ke end me `return count + st.size();` bhool jaana!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space (Stack) or $\mathcal{O}(1)$ Space (Counter).
+
+---

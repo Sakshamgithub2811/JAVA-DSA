@@ -5,16 +5,34 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `12 Days` 🔥
+* **Current Active Streak:** `13 Days` 🔥
 * **Total Unique Questions Revised:** `30 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
+  - 📙 [Stacks Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/08-Stacks/REVISION_CHEATSHEET.md)
+  - ☕ [Java DSA Syntax Cheatsheet](file:///e:/java%20Dsa/JAVA_DSA_SYNTAX_CHEATSHEET.md)
   - 📋 [10-Day Spaced Schedule](file:///e:/java%20Dsa/DAILY_REVISION_SCHEDULE.md)
 
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-08 (Tuesday) — *[COMPLETED]*
+* **Session Focus:** 6 Day-8 Permanent Unlocks (`LC 16, 18, 136, 234, 876, 141`) *(Note: Syntax Cheatsheet scan deferred to tomorrow)*
+* **Time Taken:** 15 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 16: 3Sum Closest](https://leetcode.com/problems/3sum-closest/)** | Arrays / Day-8 Permanent | `i < n - 2`; separate `diff < minDiff` update from `sum < target ? left++ : right--` | ⭐⭐⭐ Solid |
+| 2 | **[LC 18: 4Sum](https://leetcode.com/problems/4sum/)** | Arrays / Day-8 Permanent | Fix `i, j` + `(long)` cast overflow guard + duplicate skips (`i, j, left, right`) | ⭐⭐⭐ Solid |
+| 3 | **[LC 136: Single Number](https://leetcode.com/problems/single-number/)** | Arrays / Day-8 Permanent | `ans ^= nums[i]`; paired elements cancel via $a \oplus a = 0$ | ⭐⭐⭐ Muscle Memory |
+| 4 | **[LC 234: Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/)** | Linked List / Day-8 Permanent | `getMiddle` $\rightarrow$ `reverse(mid.next)` *(then optional `mid.next = null`)* $\rightarrow$ compare | ⭐⭐⭐ Solid |
+| 5 | **[LC 876: Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/)** | Linked List / Day-8 Permanent | `while (fast != null && fast.next != null)` (`slow` 1 step, `fast` 2 steps) | ⭐⭐⭐ Muscle Memory |
+| 6 | **[LC 141: Linked List Cycle I](https://leetcode.com/problems/linked-list-cycle/)** | Linked List / Day-8 Permanent | Floyd's cycle detection (`slow == fast` meets if cycle, else `fast` hits `null`) | ⭐⭐⭐ Muscle Memory |
+
+---
 
 ### 🔹 2026-12-07 (Monday) — *[COMPLETED]*
 * **Session Focus:** Next-Day Locks (`LC 725, 2816`) + Reorder List Day-4 (`LC 143`) + Day-8 Permanent Unlocks (`LC 15, 19, 160`) + `LC 11`
@@ -214,17 +232,17 @@
 | **LC 189** (Rotate Array) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ✅ 2026-12-01 | ✅ 2026-12-05 | Permanent |
 | **LC 1752** (Check Sorted & Rotated) | Arrays | 2026-11-28 | ✅ 2026-11-29 | ✅ 2026-12-02 | ✅ 2026-12-06 | Permanent |
 | **LC 206** (Reverse LL) | Linked List | 2026-11-20 | ✅ 2026-11-29 | ✅ 2026-12-02 | ✅ 2026-12-06 | Permanent |
-| **LC 876** (Middle of LL) | Linked List | 2026-11-20 | ✅ 2026-11-28 | ✅ 2026-12-05 | ⏳ Due | Locked |
-| **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-05 | ⏳ Due | Locked |
+| **LC 876** (Middle of LL) | Linked List | 2026-11-20 | ✅ 2026-11-28 | ✅ 2026-12-05 | ✅ 2026-12-08 | Permanent |
+| **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-05 | ✅ 2026-12-08 | Permanent |
 | **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-01 | ✅ 2026-12-05 | Permanent |
 | **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-07 | ⏳ Due | Locked |
 | **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
 | **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
 | **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
-| **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ✅ 2026-12-01 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 18** (4Sum) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 136** (Single Number) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 234** (Palindrome LL) | Linked List | 2026-11-20 | ✅ 2026-12-01 | ✅ 2026-12-04 | ⏳ Due | Locked |
+| **LC 16** (3Sum Closest) | Arrays | 2026-11-30 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
+| **LC 18** (4Sum) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
+| **LC 136** (Single Number) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
+| **LC 234** (Palindrome LL) | Linked List | 2026-11-20 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
 | **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ✅ 2026-12-06 | ⏳ Due | Locked |
 | **LC 82** (Remove Dupes II) | Linked List | 2026-11-18 | ✅ 2026-12-02 | ✅ 2026-12-05 | ⏳ Due | Locked |
 | **LC 92** (Reverse LL II) | Linked List | 2026-11-19 | ✅ 2026-12-02 | ✅ 2026-12-05 | ⏳ Due | Locked |
@@ -235,3 +253,5 @@
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
 | **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
 | **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
+| **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ⏳ 2026-12-09 | ⏳ | ⏳ | Solved |
+| **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ⏳ Due | ⏳ | ⏳ | Solved |

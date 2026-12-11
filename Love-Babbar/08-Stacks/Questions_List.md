@@ -2,7 +2,7 @@
 
 Yeh questions Love Babbar ke official **"Java DSA Series" (CodeHelp - by Babbar)** ke **Lecture 105 se Lecture 126 (`Stack Series Day-1` to `Day-22`)** tak exact sequence ke hisab se hain:
 
-> **Progress:** `3 / 22` Lectures Complete (`2.stackUsingLinkedList.java`, `LC 20`, `LC 1047` ✅ | `1.stackUsingArray.java` ⏳ WIP)
+> **Progress:** `4 / 22` Lectures Complete (`2.stackUsingLinkedList.java`, `LC 20`, `LC 921`, `LC 1047` ✅ | `1.stackUsingArray.java` ⏳ WIP)
 
 ---
 
@@ -18,7 +18,7 @@ Yeh questions Love Babbar ke official **"Java DSA Series" (CodeHelp - by Babbar)
 
 ## 🔹 Phase 2: Parentheses & String Stack Classics (Day 5 - Day 11)
 - [x] **Lecture 109 (Day 5):** Check String is VALID or NOT ([LeetCode 20 - Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)) ✅
-- [ ] **Lecture 110 (Day 6):** Min Addition to Make Parentheses Valid ([LeetCode 921](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/))
+- [x] **Lecture 110 (Day 6):** Min Addition to Make Parentheses Valid ([LeetCode 921](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)) ✅
 - [ ] **Lecture 111 (Day 7):** Minimum Bracket Reversal *(Count the Reversals - GFG)*
 - [ ] **Lecture 112 (Day 8):** Longest Valid Parentheses ([LeetCode 32](https://leetcode.com/problems/longest-valid-parentheses/))
 - [x] **Lecture 113 (Day 9):** Remove All Adjacent Duplicates In String ([LeetCode 1047](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)) ✅

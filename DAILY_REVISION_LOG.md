@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `1 Day (Resumed 🔥 | 14 Total Sessions)`
-* **Total Unique Questions Revised:** `34 Questions`
+* **Current Active Streak:** `1 Day (Resumed 🔥 | 15 Total Sessions)`
+* **Total Unique Questions Revised:** `35 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -17,6 +17,19 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-17 (Thursday) — *[COMPLETED]*
+* **Session Focus:** Stacks Batch Revision (`LC 1047, 20, 921`) + `LC 32` Solve
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 1047: Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)** | Stacks / Adjacent Cancellation | `!st.isEmpty() && st.peek() == ch` $\rightarrow$ `pop()`, else `push()`; `return sb.reverse().toString();` | ⭐⭐⭐ Solid |
+| 2 | **[LC 20: Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)** | Stacks / LIFO Matching | Open push; close par `isEmpty()` + mismatch guard, end me `return st.isEmpty();` | ⭐⭐⭐ Solid |
+| 3 | **[LC 921: Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)** | Stacks / Balance | Unmatched `')'` (`count++`) + unmatched `'('` (`st.size()` / `open`); `return count + st.size();` | ⭐⭐⭐ Solid |
+| 4 | **[LC 32: Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/)** | Stacks / Index Boundary | Index stack with `-1` base; `')'` par `pop()` $\rightarrow$ empty toh `push(i)`, else `i - st.peek()` | ⭐⭐⭐ Solved |
+
+---
 
 ### 🔹 2026-12-11 (Friday) — *[COMPLETED]*
 * **Session Focus:** Stack & Floyd Recent Batch 1 Lock (`LC 1047, 20, 921, 287`)
@@ -265,7 +278,9 @@
 | **LC 143** (Reorder List) | Linked List | 2026-12-03 | ✅ 2026-12-04 | ✅ 2026-12-07 | ⏳ Due | Locked |
 | **LC 725** (Split List in Parts) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
-| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
-| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
+| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
 | **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
-| **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
+| **LC 32** (Longest Valid Parentheses) | Stacks | 2026-12-17 | ⏳ | ⏳ | ⏳ | Solved |
+| **LC 71** (Simplify Path) | Stacks | 2026-12-18 | ⏳ | ⏳ | ⏳ | Solved |

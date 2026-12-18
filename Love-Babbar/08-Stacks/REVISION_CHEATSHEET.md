@@ -5,7 +5,7 @@
 ---
 
 ## 🧠 The 5 Stack Patterns (Trigger Map)
-1. **Matching & Adjacent Cancellation:** Open/new `push`, matching close/dupe `pop` (`LC 1047, LC 20, LC 921, LC 71, LC 735`)
+1. **Matching & Adjacent Cancellation:** Open/new `push`, matching close/dupe `pop` (`LC 1047, LC 20, LC 921, LC 32, LC 71, LC 735`)
 2. **Monotonic Stack:** Next/Previous Greater or Smaller (`LC 496, LC 503, LC 739, LC 901, LC 402, LC 84, LC 85`)
 3. **Nested State Saving:** Bracket ke andar bracket (`LC 394, LC 150`)
 4. **Stack + Recursion:** Sort/Reverse/Middle without extra space (`Lec 107–108`)
@@ -88,5 +88,60 @@
   1. `st.isEmpty()` par `return count;` mat karna (`")("` case me loop aadha chhoot jaayega!) — wahin `count++` karke aage badho.
   2. Loop ke end me `return count + st.size();` bhool jaana!
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space (Stack) or $\mathcal{O}(1)$ Space (Counter).
+
+---
+
+### 4️⃣ LeetCode 32: Longest Valid Parentheses
+* **Pattern:** Index Boundary Stack (`st.push(-1)` base wall)
+* **The "Aha!" Invariant:**
+  ```java
+  Stack<Integer> st = new Stack<>();
+  st.push(-1); // base boundary for valid length
+  int maxLen = 0;
+
+  for (int i = 0; i < s.length(); i++) {
+      if (s.charAt(i) == '(') {
+          st.push(i);
+      } else {
+          st.pop();
+          if (st.isEmpty()) {
+              st.push(i); // unmatched ')' becomes new boundary
+          } else {
+              maxLen = Math.max(maxLen, i - st.peek());
+          }
+      }
+  }
+  return maxLen;
+  ```
+* **Interview Trap:**
+  1. Char nahi **index** push karo taaki `i - st.peek()` se contiguous length mile (`"()(()"` me index `2` wall ban kar length `2` par rokta hai).
+  2. `')'` par `pop()` ke baad stack empty ho toh `st.push(i)` zaroor karo (nayi invalid boundary).
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space.
+
+---
+
+### 5️⃣ LeetCode 71: Simplify Path
+* **Pattern:** Matching & Cancellation (`".."` = Backspace `pop()`)
+* **The "Aha!" Invariant:**
+  ```java
+  Stack<String> st = new Stack<>();
+  for (String dir : path.split("/")) {
+      if (dir.equals("") || dir.equals(".")) continue;
+      else if (dir.equals("..")) {
+          if (!st.isEmpty()) st.pop();
+      } else {
+          st.push(dir);
+      }
+  }
+  if (st.isEmpty()) return "/";
+  StringBuilder sb = new StringBuilder();
+  for (String dir : st) sb.append("/").append(dir);
+  return sb.toString();
+  ```
+* **Interview Trap:**
+  1. `"/../"` case: stack empty hone par `pop()` mat karna, aur end me empty stack par `"/"` return karo.
+  2. `"..."` valid folder naam hai — sirf exact `""`, `"."`, `".."` special hain (`.equals()` use karo, `==` nahi).
+  3. Java `Stack` `for-each` me bottom-to-top iterate hota hai, isliye `reverse()` ki zaroorat nahi padti!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space.
 
 ---

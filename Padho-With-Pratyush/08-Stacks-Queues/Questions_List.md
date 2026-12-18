@@ -3,7 +3,7 @@
 Source: **DSA Patterns Cheat Sheet (`7. Pattern: Stack`, Rows 67–76)**
 
 > **Total Problems:** `9 Problems` (`6` Core Green + `3` Problem Challenges)
-> **Solved:** `2 / 9`
+> **Solved:** `3 / 9`
 
 ---
 
@@ -28,7 +28,7 @@ Source: **DSA Patterns Cheat Sheet (`7. Pattern: Stack`, Rows 67–76)**
 
 - [ ] **Challenge 01:** Remove Nodes From Linked List ([LeetCode 2487](https://leetcode.com/problems/remove-nodes-from-linked-list/))
   - *Pattern:* Monotonic Stack + Linked List Combo!
-- [ ] **Challenge 02:** Simplify Path ([LeetCode 71](https://leetcode.com/problems/simplify-path/))
+- [x] **Challenge 02:** Simplify Path ([LeetCode 71](https://leetcode.com/problems/simplify-path/)) ✅
   - *Cross-Ref:* Love Babbar Lec 114 *(Pattern 1: `..` = pop directory)*
 - [ ] **Challenge 03:** Remove K Digits ([LeetCode 402](https://leetcode.com/problems/remove-k-digits/))
   - *Cross-Ref:* Love Babbar Lec 119 *(Pattern 2: Monotonic Increasing Stack)*

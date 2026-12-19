@@ -4,14 +4,14 @@ Dono courses (**Padho with Pratyush** & **Love Babbar**) ki DSA practice ke liye
 
 ---
 
-## 📊 Live Progress Scoreboard (`50` Items Complete!)
+## 📊 Live Progress Scoreboard (`51` Items Complete!)
 
 | Topic | Coding Problems Solved | Scratch Implementations | Total |
 | :--- | :---: | :---: | :---: |
 | **Arrays (`03-Arrays`)** | **`19`** *(14 Two-Pointers + `LC 136, 1752, 189, 88, 287`)* | — | **19** |
 | **Linked List (`07-LinkedList`)** | **`22`** *(`4` Core `[ ]` remaining: `LC 25, 2, 138, 148`)* | **`3`** *(Singly, Doubly, Circular)* | **25** |
-| **Stacks (`08-Stacks`)** | **`5`** *(`LC 1047, 20, 921, 32 [Hard], 71`)* | **`1`** *(`Stack using LL`; Array WIP)* | **6** |
-| **GRAND TOTAL** | **`46` Problems** *(Unique LC / GFG)* | **`4` Scratch DS** | **`50` Items** 🏆 |
+| **Stacks (`08-Stacks`)** | **`6`** *(`LC 1047, 20, 921, 32 [Hard], 71, 735`)* | **`1`** *(`Stack using LL`; Array WIP)* | **7** |
+| **GRAND TOTAL** | **`47` Problems** *(Unique LC / GFG)* | **`4` Scratch DS** | **`51` Items** 🏆 |
 
 ### 🎯 Active Roadmap Focus (`DSA-First Mode`)
 1. **Current Sprint:** **Stacks (`08-Stacks`)** — Pattern 1 (`LC 1209, Min Reversal, LC 735`) ➔ Monotonic Stack (`LC 496/503, 739, 901, 1019, 2487, 402, 84, 85`) ➔ `LC 394` & Design

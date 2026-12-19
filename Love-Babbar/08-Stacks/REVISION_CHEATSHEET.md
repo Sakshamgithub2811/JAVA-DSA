@@ -145,3 +145,26 @@
 * **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space.
 
 ---
+
+### 6️⃣ LeetCode 735: Asteroid Collision
+* **Pattern:** Matching & Collision Cancellation (`+` Right `➔` vs `-` Left `⬅`)
+* **The "Aha!" Invariant:**
+  ```java
+  Stack<Integer> st = new Stack<>();
+  for (int curr : asteroids) {
+      boolean alive = true;
+      while (!st.isEmpty() && st.peek() > 0 && curr < 0) {
+          if (st.peek() < -curr) st.pop();
+          else if (st.peek() == -curr) { st.pop(); alive = false; break; }
+          else { alive = false; break; }
+      }
+      if (alive) st.push(curr);
+  }
+  // Fill int[] ans backwards from ans.length - 1 down to 0
+  ```
+* **Interview Trap:**
+  1. Collision **sirf** `st.peek() > 0 && curr < 0` par hota hai (`[-2, -1, 1, 2]` me koi collision nahi!).
+  2. `break;` bhool gaye toh `else` me infinite loop ya `==` me mara hua asteroid pichle wale ko phod dega!
+* **Complexity:** $\mathcal{O}(N)$ Time, $\mathcal{O}(N)$ Space.
+
+---

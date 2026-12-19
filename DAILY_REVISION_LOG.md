@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `1 Day (Resumed 🔥 | 15 Total Sessions)`
-* **Total Unique Questions Revised:** `35 Questions`
+* **Current Active Streak:** `1 Day (Resumed 🔥 | 16 Total Sessions)`
+* **Total Unique Questions Revised:** `36 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -17,6 +17,19 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-19 (Saturday) — *[COMPLETED]*
+* **Session Focus:** Stacks Next-Day Lock (`LC 32 [Hard]` & `LC 71`)
+* **Time Taken:** 10 Minutes
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 32: Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/)** | Stacks / Wall Index Trick | `-1` base wall; unmatched index acts as left wall so `i - st.peek()` gives exact length | ⭐⭐⭐ Solid |
+| 2 | **[LC 71: Simplify Path](https://leetcode.com/problems/simplify-path/)** | Stacks / Path Backspace | `split("/")` $\rightarrow$ skip `""`/`"."`, `".."` pops if non-empty, `.equals()` check + `for-each` join | ⭐⭐⭐ Solid |
+| 3 | **[LC 287: Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)** | Arrays / Floyd Day-4 | `slow = nums[slow]`, `fast = nums[nums[fast]]`; meet par `slow = 0` reset $\rightarrow$ 1-1 step | ⭐⭐⭐ Solid |
+
+---
 
 ### 🔹 2026-12-17 (Thursday) — *[COMPLETED]*
 * **Session Focus:** Stacks Batch Revision (`LC 1047, 20, 921`) + `LC 32` Solve
@@ -280,7 +293,8 @@
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
 | **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
 | **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
-| **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ✅ 2026-12-11 | ⏳ Due | ⏳ | Locked |
+| **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-19 | ⏳ | Locked |
 | **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
-| **LC 32** (Longest Valid Parentheses) | Stacks | 2026-12-17 | ⏳ | ⏳ | ⏳ | Solved |
-| **LC 71** (Simplify Path) | Stacks | 2026-12-18 | ⏳ | ⏳ | ⏳ | Solved |
+| **LC 32** (Longest Valid Parentheses) | Stacks | 2026-12-17 | ✅ 2026-12-19 | ⏳ Due | ⏳ | Locked |
+| **LC 71** (Simplify Path) | Stacks | 2026-12-18 | ✅ 2026-12-19 | ⏳ Due | ⏳ | Locked |
+| **LC 735** (Asteroid Collision) | Stacks | 2026-12-19 | ⏳ 2026-12-20 | ⏳ | ⏳ | Solved |

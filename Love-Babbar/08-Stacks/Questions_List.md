@@ -2,7 +2,7 @@
 
 Yeh questions Love Babbar ke official **"Java DSA Series" (CodeHelp - by Babbar)** ke **Lecture 105 se Lecture 126 (`Stack Series Day-1` to `Day-22`)** tak exact sequence ke hisab se hain:
 
-> **Progress:** `6 / 22` Lectures Complete (`2.stackUsingLinkedList.java`, `LC 20`, `LC 921`, `LC 32`, `LC 1047`, `LC 71` ✅ | `1.stackUsingArray.java` ⏳ WIP)
+> **Progress:** `7 / 22` Lectures Complete (`2.stackUsingLinkedList.java`, `LC 20`, `LC 921`, `LC 32`, `LC 1047`, `LC 71`, `LC 735` ✅ | `1.stackUsingArray.java` ⏳ WIP)
 
 ---
 
@@ -39,7 +39,7 @@ Yeh questions Love Babbar ke official **"Java DSA Series" (CodeHelp - by Babbar)
 ---
 
 ## 🔹 Phase 4: Stack Hard & Histogram Finale (Day 19 - Day 22)
-- [ ] **Lecture 123 (Day 19):** Asteroid Collision ([LeetCode 735](https://leetcode.com/problems/asteroid-collision/))
+- [x] **Lecture 123 (Day 19):** Asteroid Collision ([LeetCode 735](https://leetcode.com/problems/asteroid-collision/)) ✅
 - [ ] **Lecture 124 (Day 20):** Next/Previous Smaller/Greater Element ([LeetCode 496](https://leetcode.com/problems/next-greater-element-i/) / [LeetCode 503](https://leetcode.com/problems/next-greater-element-ii/))
 - [ ] **Lecture 125 (Day 21):** Largest Area in a Histogram ([LeetCode 84](https://leetcode.com/problems/largest-rectangle-in-histogram/))
 - [ ] **Lecture 126 (Day 22):** Maximal Rectangle ([LeetCode 85](https://leetcode.com/problems/maximal-rectangle/))
@@ -48,11 +48,11 @@ Yeh questions Love Babbar ke official **"Java DSA Series" (CodeHelp - by Babbar)
 
 ## 🎯 Recommended Coding Sequence (Easy ➔ Hard Pattern Order)
 
-* **Done So Far (`6`):** `2.stackUsingLinkedList.java` ✅, `LC 1047` ✅, `LC 20` ✅, `LC 921` ✅, `LC 32` *(Hard!)* ✅, `LC 71` ✅
+* **Done So Far (`7`):** `2.stackUsingLinkedList.java` ✅, `LC 1047` ✅, `LC 20` ✅, `LC 921` ✅, `LC 32` *(Hard!)* ✅, `LC 71` ✅, `LC 735` ✅
 * **Step 1 (Finish Pattern 1 — Matching & Cancellation):**
   1. [ ] `LC 1209` — Remove All Adjacent Duplicates In String II *(Pratyush #06)*
   2. [ ] Minimum Bracket Reversal *(GFG — Lec 111)*
-  3. [ ] `LC 735` — Asteroid Collision *(Lec 123)*
+  3. [x] `LC 735` — Asteroid Collision *(Lec 123)* ✅
 * **Step 2 (Pattern 2 — Monotonic Stack):**
   4. [ ] Monotonic Stack Base + Next/Prev Smaller & Greater *(Lec 116 & 124)*
   5. [ ] `LC 496` & `LC 503` — Next Greater Element I & II

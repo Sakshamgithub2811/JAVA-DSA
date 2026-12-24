@@ -17,7 +17,7 @@ class stackUsingLinkedList{
         this.top = null;
         this.size = 0;
     }
-    boolean isEmpty(){
+    boolean isEmpty(){ 
         return top == null;
     }
 

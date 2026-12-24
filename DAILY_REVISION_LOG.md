@@ -5,8 +5,8 @@
 ---
 
 ## 📊 Quick Summary & Progress Scoreboard
-* **Current Active Streak:** `1 Day (Resumed 🔥 | 16 Total Sessions)`
-* **Total Unique Questions Revised:** `36 Questions`
+* **Current Active Streak:** `2 Days (Resumed 🔥 | 18 Total Sessions)`
+* **Total Unique Questions Revised:** `37 Questions`
 * **Primary Cheatsheets:**
   - 📘 [Arrays Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/03-Arrays/REVISION_CHEATSHEET.md)
   - 📗 [Linked List Revision Cheatsheet](file:///e:/java%20Dsa/Love-Babbar/07-LinkedList/REVISION_CHEATSHEET.md)
@@ -17,6 +17,36 @@
 ---
 
 ## 🗓️ Date-Wise Revision Journal (Log Entries)
+
+### 🔹 2026-12-22 (Tuesday) — *[COMPLETED]*
+* **Session Focus:** Arrays Day-8 (`LC 26, 27, 977`) + Stacks Day-8 Permanent (`LC 1047, 20`)
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 26: Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)** | Arrays / Day-8 Permanent | `officer = 0`; `nums[cm] != nums[officer]` $\rightarrow$ `officer++`, `nums[officer] = nums[cm]` | ⭐⭐⭐ Muscle Memory |
+| 2 | **[LC 27: Remove Element](https://leetcode.com/problems/remove-element/)** | Arrays / Day-8 Permanent | `writer = 0`; `nums[reader] != val` $\rightarrow$ `nums[writer++] = nums[reader]` | ⭐⭐⭐ Muscle Memory |
+| 3 | **[LC 977: Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)** | Arrays / Day-8 Permanent | Compare `leftSq` vs `rightSq`, fill `res[k]` from $k = n - 1$ down to `0` | ⭐⭐⭐ Muscle Memory |
+| 4 | **[LC 1047: Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)** | Stacks / Day-8 Permanent | `!st.isEmpty() && st.peek() == ch` $\rightarrow$ `pop()`, else `push()`; `return sb.reverse().toString();` | ⭐⭐⭐ Muscle Memory |
+| 5 | **[LC 20: Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)** | Stacks / Day-8 Permanent | Open push; close par `isEmpty()` + mismatch guard, end me `return st.isEmpty();` | ⭐⭐⭐ Muscle Memory |
+
+---
+
+### 🔹 2026-12-21 (Monday) — *[COMPLETED]*
+* **Session Focus:** Stacks Revision (`LC 735, 32, 71`) + Arrays Day-8 (`LC 75, 11, 88`) + LL Day-4 (`LC 725`)
+* **Logged Questions:**
+
+| # | Question | Topic / Pattern | Core Invariant Recalled | Confidence |
+| :--- | :--- | :--- | :--- | :---: |
+| 1 | **[LC 735: Asteroid Collision](https://leetcode.com/problems/asteroid-collision/)** | Stacks / Collision Simulation | Only `+` (right) followed by `-` (left) collides; `while` loop pops smaller `+`, equal dono destroy, `-` survives if stack empty or top `< 0` | ⭐⭐⭐ Solid |
+| 2 | **[LC 32: Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/)** | Stacks / Wall Index Trick | `-1` base wall; unmatched index acts as left wall so `i - st.peek()` gives exact length | ⭐⭐⭐ Solid |
+| 3 | **[LC 71: Simplify Path](https://leetcode.com/problems/simplify-path/)** | Stacks / Path Backspace | `split("/")` $\rightarrow$ skip `""`/`"."`, `".."` pops if non-empty, `.equals()` check + `for-each` join | ⭐⭐⭐ Solid |
+| 4 | **[LC 75: Sort Colors](https://leetcode.com/problems/sort-colors/)** | Arrays / Day-8 Permanent | DNF 3-pointer (`low, mid, high`); swap `2` with `high--` without `mid++` | ⭐⭐⭐ Muscle Memory |
+| 5 | **[LC 11: Container With Most Water](https://leetcode.com/problems/container-with-most-water/)** | Arrays / Day-8 Permanent | Shorter wall is bottleneck $\rightarrow$ `h[l] < h[r] ? l++ : r--` | ⭐⭐⭐ Muscle Memory |
+| 6 | **[LC 88: Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)** | Arrays / Day-8 Permanent | Fill backward from `k = m + n - 1` comparing `p1` vs `p2` to avoid overwrites | ⭐⭐⭐ Muscle Memory |
+| 7 | **[LC 725: Split Linked List in Parts](https://leetcode.com/problems/split-linked-list-in-parts/)** | Linked List / Quotient-Remainder | `base = n / k`, `extra = n % k`, `j = 1 < partSize` walk, cut `curr.next = null`, `curr = nextPart` | ⭐⭐⭐ Solid |
+
+---
 
 ### 🔹 2026-12-19 (Saturday) — *[COMPLETED]*
 * **Session Focus:** Stacks Next-Day Lock (`LC 32 [Hard]` & `LC 71`)
@@ -265,17 +295,17 @@
 | **LC 283** (Move Zeroes) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
 | **LC 344** (Reverse String) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
 | **LC 125** (Valid Palindrome) | Arrays | 2026-11-25 | ✅ 2026-11-26 | ✅ 2026-12-02 | ⏳ | Locked |
-| **LC 26** (Remove Duplicates) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 27** (Remove Element) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 977** (Squares Sorted) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ⏳ Due | Locked |
-| **LC 88** (Merge Sorted) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ✅ 2026-12-06 | ⏳ Due | Locked |
+| **LC 26** (Remove Duplicates) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ✅ 2026-12-22 | Permanent |
+| **LC 27** (Remove Element) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ✅ 2026-12-22 | Permanent |
+| **LC 977** (Squares Sorted) | Arrays | 2026-11-26 | ✅ 2026-11-27 | ✅ 2026-12-04 | ✅ 2026-12-22 | Permanent |
+| **LC 88** (Merge Sorted) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ✅ 2026-12-06 | ✅ 2026-12-21 | Permanent |
 | **LC 189** (Rotate Array) | Arrays | 2026-11-27 | ✅ 2026-11-28 | ✅ 2026-12-01 | ✅ 2026-12-05 | Permanent |
 | **LC 1752** (Check Sorted & Rotated) | Arrays | 2026-11-28 | ✅ 2026-11-29 | ✅ 2026-12-02 | ✅ 2026-12-06 | Permanent |
 | **LC 206** (Reverse LL) | Linked List | 2026-11-20 | ✅ 2026-11-29 | ✅ 2026-12-02 | ✅ 2026-12-06 | Permanent |
 | **LC 876** (Middle of LL) | Linked List | 2026-11-20 | ✅ 2026-11-28 | ✅ 2026-12-05 | ✅ 2026-12-08 | Permanent |
 | **LC 141** (LL Cycle I) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-05 | ✅ 2026-12-08 | Permanent |
 | **LC 142** (LL Cycle II) | Linked List | 2026-11-21 | ✅ 2026-11-28 | ✅ 2026-12-01 | ✅ 2026-12-05 | Permanent |
-| **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-07 | ⏳ Due | Locked |
+| **LC 11** (Container Most Water) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-07 | ✅ 2026-12-21 | Permanent |
 | **LC 15** (3Sum) | Arrays | 2026-11-29 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
 | **LC 19** (Remove Nth From End) | Linked List | 2026-11-21 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
 | **LC 160** (Intersection of LL) | Linked List | 2026-11-22 | ✅ 2026-11-30 | ✅ 2026-12-03 | ✅ 2026-12-07 | Permanent |
@@ -283,18 +313,18 @@
 | **LC 18** (4Sum) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
 | **LC 136** (Single Number) | Arrays | 2026-12-01 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
 | **LC 234** (Palindrome LL) | Linked List | 2026-11-20 | ✅ 2026-12-01 | ✅ 2026-12-04 | ✅ 2026-12-08 | Permanent |
-| **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ✅ 2026-12-06 | ⏳ Due | Locked |
+| **LC 75** (Sort Colors) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ✅ 2026-12-06 | ✅ 2026-12-21 | Permanent |
 | **LC 82** (Remove Dupes II) | Linked List | 2026-11-18 | ✅ 2026-12-02 | ✅ 2026-12-05 | ⏳ Due | Locked |
 | **LC 92** (Reverse LL II) | Linked List | 2026-11-19 | ✅ 2026-12-02 | ✅ 2026-12-05 | ⏳ Due | Locked |
 | **LC 42** (Trapping Rain Water) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ✅ 2026-12-06 | ⏳ Due | Locked |
 | **LC 259 / GFG** (Triplets Smaller Sum) | Arrays | 2026-12-02 | ✅ 2026-12-03 | ✅ 2026-12-06 | ⏳ Due | Locked |
 | **LC 143** (Reorder List) | Linked List | 2026-12-03 | ✅ 2026-12-04 | ✅ 2026-12-07 | ⏳ Due | Locked |
-| **LC 725** (Split List in Parts) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
+| **LC 725** (Split List in Parts) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ✅ 2026-12-21 | ⏳ | Locked |
 | **LC 2816** (Double Number LL) | Linked List | 2026-12-06 | ✅ 2026-12-07 | ⏳ Due | ⏳ | Locked |
-| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
-| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
+| **LC 1047** (Remove Adjacent Dupes) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ✅ 2026-12-22 | Permanent |
+| **LC 20** (Valid Parentheses) | Stacks | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-17 | ✅ 2026-12-22 | Permanent |
 | **LC 287** (Find Duplicate Number) | Arrays / Floyd | 2026-12-08 | ✅ 2026-12-11 | ✅ 2026-12-19 | ⏳ | Locked |
 | **LC 921** (Min Add Parentheses Valid) | Stacks | 2026-12-09 | ✅ 2026-12-11 | ✅ 2026-12-17 | ⏳ | Locked |
-| **LC 32** (Longest Valid Parentheses) | Stacks | 2026-12-17 | ✅ 2026-12-19 | ⏳ Due | ⏳ | Locked |
-| **LC 71** (Simplify Path) | Stacks | 2026-12-18 | ✅ 2026-12-19 | ⏳ Due | ⏳ | Locked |
-| **LC 735** (Asteroid Collision) | Stacks | 2026-12-19 | ⏳ 2026-12-20 | ⏳ | ⏳ | Solved |
+| **LC 32** (Longest Valid Parentheses) | Stacks | 2026-12-17 | ✅ 2026-12-19 | ✅ 2026-12-21 | ⏳ | Locked |
+| **LC 71** (Simplify Path) | Stacks | 2026-12-18 | ✅ 2026-12-19 | ✅ 2026-12-21 | ⏳ | Locked |
+| **LC 735** (Asteroid Collision) | Stacks | 2026-12-19 | ✅ 2026-12-21 | ⏳ Due | ⏳ | Locked |
